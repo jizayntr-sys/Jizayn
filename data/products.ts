@@ -735,7 +735,7 @@ const rawProducts: Product[] = [
       url: 'https://www.jizayn.com',
       logo: 'https://www.jizayn.com/JizaynLogo.svg'
     },
-    isFeatured: true,
+    isFeatured: false,
     sortOrder: 3,
     locales: {
       tr: {
@@ -1748,6 +1748,328 @@ const rawProducts: Product[] = [
           {
             question: 'Is mounting included?',
             answer: 'No. The piece is large and heavy; transport and wall anchoring are the buyer’s responsibility. Anchoring hardware is not included.'
+          }
+        ],
+        reviews: []
+      }
+    }
+  },
+  {
+    id: 'floral-walnut-sofa',
+    category: 'furniture',
+    tags: ['sofa', 'settee', 'chaise', 'walnut', 'beech', 'handmade', 'floral', 'living-room'],
+    createdAt: '2026-12-02T12:00:00.000Z',
+    updatedAt: '2026-12-02T12:00:00.000Z',
+    brand: {
+      name: 'Jizayn',
+      url: 'https://www.jizayn.com',
+      logo: 'https://www.jizayn.com/JizaynLogo.svg'
+    },
+    isFeatured: true,
+    sortOrder: 6,
+    locales: {
+      tr: {
+        slug: 'el-yapimi-cicek-desenli-ceviz-detayli-kanepe',
+        name: 'El Yapımı Çiçek Desenli Ceviz Detaylı Kanepe',
+        description: 'El yapımı ahşap iskeletli, çiçek desenli baskı kumaşlı kanepe. Oval ahşap çerçeveli kadife sırt, yuvarlak yastık ve torna ceviz ayaklar. Ceviz veya kayın; diğer ağaçlar siparişe göre. Yaklaşık 165 x 70 x 90 cm. Yapım süresi 2 hafta. Fiyat 150.000 TL.',
+        images: [
+          {
+            url: '/images/products/Kanepe/jizayn-kanepe-on-gorunum.webp',
+            alt: 'Jizayn çiçek desenli ceviz detaylı kanepe - ön görünüm, kahverengi kadife sırt ve torna ayaklar',
+            pinterestDescription: 'Jizayn el yapımı çiçek desenli ahşap kanepe ceviz torna ayaklı'
+          },
+          {
+            url: '/images/products/Kanepe/jizayn-kanepe-sicak-isik.webp',
+            alt: 'Jizayn çiçek desenli kanepe - sıcak ışıkta salon ortamı',
+            pinterestDescription: 'Jizayn çiçek desenli ahşap kanepe sıcak ışıklı oturma odasında'
+          },
+          {
+            url: '/images/products/Kanepe/jizayn-kanepe-pencere-isigi.webp',
+            alt: 'Jizayn çiçek desenli kanepe - pencere ışığında üst açı',
+            pinterestDescription: 'Jizayn ahşap çerçeveli çiçek desenli kanepe pencere ışığında'
+          },
+          {
+            url: '/images/products/Kanepe/jizayn-kanepe-lale-papatya-yakin.webp',
+            alt: 'Jizayn çiçek desenli kanepe - lale ve papatya desenli kumaş yakın plan',
+            pinterestDescription: 'Jizayn kanepe lale ve papatya desenli kumaş detayı'
+          },
+          {
+            url: '/images/products/Kanepe/jizayn-kanepe-kumas-ceviz-ayak.webp',
+            alt: 'Jizayn çiçek desenli kanepe - kumaş ve ceviz torna ayak detayı',
+            pinterestDescription: 'Jizayn kanepe ceviz torna ayak ve kadife oturak detayı'
+          }
+        ],
+        video: undefined,
+        intro: 'El Yapımı Çiçek Desenli Ceviz Detaylı Kanepe, salon, yatak odası veya giriş için üretilmiş şezlong formunda bir kanepedir. Oval ahşap çerçeveli sırt, yuvarlak yastık ve torna ayaklar atölyede el işçiliğiyle yapılır. Kumaş, çiçek desenli baskı kumaştır; sırt ve oturağın bir bölümü kahverengi kadife ile birleşir. İskelet ceviz veya kayından yapılır; diğer ağaçlar siparişe göre seçilebilir. Ölçü yaklaşık 165 x 70 x 90 cm, yapım süresi 2 haftadır.',
+        contentSections: [
+          {
+            title: 'Tasarım',
+            body: 'Tek tarafı yükselen oval sırt, yanında yuvarlak bir yastık ve yumuşak kıvrımlı bir oturak vardır. Oturağın bir bölümü krem zeminli çiçek desenli kumaş, diğer bölümü kahverengi kadifedir. Alt kasa dalgalı hatlıdır; altında torna işlenmiş altı ayak durur.',
+          },
+          {
+            title: 'Malzeme ve Üretim',
+            items: [
+              'İskelet ve ayaklar: ceviz veya kayın ahşap',
+              'Diğer ağaç türleri: siparişe göre',
+              'Kumaş: çiçek desenli baskı kumaş + kadife',
+              'Atölyede el işçiliği',
+              'Yapım süresi: 2 hafta',
+            ],
+          },
+          {
+            title: 'Ölçüler (yaklaşık)',
+            items: [
+              'En: yaklaşık 165 cm',
+              'Derinlik: yaklaşık 70 cm',
+              'Yükseklik (sırt dahil): yaklaşık 90 cm',
+              'Kesin ölçü, siparişte alanınıza göre belirlenir.',
+            ],
+          },
+          {
+            title: 'Kullanım',
+            items: [
+              'Salon: pencere önü veya duvar kenarı oturma köşesi',
+              'Yatak odası: yatak ucu veya okuma köşesi',
+              'Giriş / koridor: şık oturma alanı',
+            ],
+          },
+          {
+            title: 'Jizayn Farkı',
+            items: [
+              'Atölyede siparişe göre üretilir',
+              'Ahşap türü ve kumaş seçilebilir',
+              'Seri üretim kalıbı değil, yerli el emeği',
+              'Türk malı',
+            ],
+          },
+          {
+            title: 'Kullanım ve Bakım',
+            items: [
+              'Kumaş: kuru fırça veya elektrikli süpürge (düşük emiş). Islak bezle ovmayın.',
+              'Ahşap: kuru veya hafif nemli yumuşak bez. Kimyasal kullanmayın.',
+              'Konum: direkt güneş, kalorifer yanı ve nemden uzak tutun.',
+            ],
+          },
+        ],
+        packageContents: [
+          { text: '1 adet el yapımı çiçek desenli ahşap kanepe' },
+          { text: 'Yuvarlak sırt yastığı (kanepe ile birlikte)' },
+          { text: 'Yan sehpa, halı ve dekor ürünleri dahil değildir', included: false },
+        ],
+        importantNotes: [
+          { title: 'Fiyat:', text: '150.000 TL. Kargo ve KDV durumu için sipariş öncesi teyit alın.' },
+          { title: 'Yapım süresi:', text: 'Sipariş sonrası yaklaşık 2 hafta.' },
+          { title: 'Malzeme:', text: 'Ceviz veya kayın ahşap; diğer ağaçlar siparişe göre. Kumaş baskı kumaştır.' },
+          { title: 'Ölçü:', text: 'Ölçüler yaklaşıktır; kesin ölçü sipariş sırasında netleştirilir.' },
+          { title: 'Görseller:', text: 'Görseller tasarımı gösterir. Ahşap tonu, kumaş deseni ve renk tonu siparişe göre farklılık gösterebilir.' },
+          { title: 'El yapımı:', text: 'Damar ve ton farkı normaldir.' },
+        ],
+        careGuide: {
+          name: 'Ahşap İskeletli Kumaş Kanepe Bakımı',
+          description: 'Ahşap ayak ve kumaş yüzey için temel bakım.',
+          steps: [
+            { name: 'Kumaş temizliği', text: 'Düzenli olarak kuru fırça veya düşük emişli süpürgeyle tozu alın. Leke olursa hemen kuru bezle bastırın, ovmayın.' },
+            { name: 'Ahşap bakımı', text: 'Ayak ve çerçeveyi kuru veya hafif nemli yumuşak bezle silin. Aşındırıcı ve kimyasal kullanmayın.' },
+            { name: 'Konum', text: 'Direkt güneşten ve kalorifer yanından uzak tutun; kumaş solabilir, ahşap çatlayabilir.' },
+          ],
+        },
+        dimensions: 'Yaklaşık 165 x 70 x 90 cm (en x derinlik x yükseklik)',
+        materials: 'Ceviz veya kayın ahşap iskelet ve ayaklar (diğer ağaçlar siparişe göre), çiçek desenli baskı kumaş ve kadife',
+        specifications: [
+          'Şezlong formunda kanepe',
+          'Oval ahşap çerçeveli sırt + yuvarlak yastık',
+          'Torna ahşap ayaklar',
+          'Yapım süresi 2 hafta',
+        ],
+        sku: 'JIZAYN-KANEPE-001',
+        gtin: undefined,
+        availability: 'InStock',
+        priceRange: {
+          min: 150000,
+          max: 150000,
+          currency: 'TRY'
+        },
+        shopierUrl: 'https://www.shopier.com/jizayn',
+        amazonUrl: undefined,
+        amazonOffer: undefined,
+        etsyUrl: undefined,
+        etsyOffer: undefined,
+        metaTitle: 'El Yapımı Çiçek Desenli Ahşap Kanepe, Ceviz Detaylı | Jizayn',
+        metaDescription: 'Ceviz veya kayın el yapımı ahşap kanepe. Çiçek desenli baskı kumaş, kadife sırt, torna ayaklar. Yaklaşık 165 x 70 x 90 cm. Yapım 2 hafta. 150.000 TL.',
+        metaKeywords: ['ahşap kanepe', 'el yapımı kanepe', 'ceviz kanepe', 'çiçek desenli kanepe', 'şezlong kanepe', 'Jizayn'],
+        faq: [
+          {
+            question: 'Hangi ağaçtan yapılıyor?',
+            answer: 'Standart olarak ceviz veya kayın. Diğer ağaç türleri siparişe göre yapılabilir.'
+          },
+          {
+            question: 'Kumaş nasıl?',
+            answer: 'Çiçek desenli baskı kumaş kullanılır; sırt ve oturağın bir bölümü kahverengi kadifedir.'
+          },
+          {
+            question: 'Ölçüleri nedir?',
+            answer: 'Yaklaşık 165 cm en, 70 cm derinlik, 90 cm yükseklik. Kesin ölçü sipariş sırasında netleştirilir.'
+          },
+          {
+            question: 'Ne kadar sürede hazır olur?',
+            answer: 'Sipariş sonrası yapım süresi yaklaşık 2 haftadır.'
+          },
+          {
+            question: 'Fiyat nedir?',
+            answer: 'Kanepe 150.000 TL. Kargo ve KDV durumu için sipariş öncesi teyit alın.'
+          }
+        ],
+        reviews: []
+      },
+      en: {
+        slug: 'handmade-floral-print-walnut-detail-sofa',
+        name: 'Handmade Floral Print Sofa with Walnut Details',
+        description: 'Handmade wooden-frame sofa with floral print fabric. Oval wood-framed velvet back, round bolster and turned walnut legs. Walnut or beech; other woods on request. About 165 x 70 x 90 cm. Build time 2 weeks. Price 150,000 TRY.',
+        images: [
+          {
+            url: '/images/products/Kanepe/jizayn-kanepe-on-gorunum.webp',
+            alt: 'Jizayn floral print sofa with walnut details - front view, brown velvet back and turned legs',
+            pinterestDescription: 'Jizayn handmade floral print wooden sofa with turned walnut legs'
+          },
+          {
+            url: '/images/products/Kanepe/jizayn-kanepe-sicak-isik.webp',
+            alt: 'Jizayn floral print sofa - warm light living room setting',
+            pinterestDescription: 'Jizayn floral print wooden sofa in a warm-lit living room'
+          },
+          {
+            url: '/images/products/Kanepe/jizayn-kanepe-pencere-isigi.webp',
+            alt: 'Jizayn floral print sofa - high angle in window light',
+            pinterestDescription: 'Jizayn wood-framed floral sofa in window light'
+          },
+          {
+            url: '/images/products/Kanepe/jizayn-kanepe-lale-papatya-yakin.webp',
+            alt: 'Jizayn floral print sofa - close-up of tulip and daisy fabric',
+            pinterestDescription: 'Jizayn sofa tulip and daisy print fabric detail'
+          },
+          {
+            url: '/images/products/Kanepe/jizayn-kanepe-kumas-ceviz-ayak.webp',
+            alt: 'Jizayn floral print sofa - fabric and turned walnut leg detail',
+            pinterestDescription: 'Jizayn sofa turned walnut leg and velvet seat detail'
+          }
+        ],
+        video: undefined,
+        intro: 'The Handmade Floral Print Sofa with Walnut Details is a chaise-style sofa for a living room, bedroom or hallway. The oval wood-framed back, round bolster and turned legs are made by hand in the workshop. The fabric is a floral print; part of the back and seat is joined with brown velvet. The frame is walnut or beech; other woods can be chosen on request. Size is about 165 x 70 x 90 cm and build time is 2 weeks.',
+        contentSections: [
+          {
+            title: 'Design',
+            body: 'One side of the oval back rises, with a round bolster beside it and a softly curved seat. Part of the seat is cream floral print fabric, the rest is brown velvet. The apron has a wavy line, and six turned legs sit beneath it.',
+          },
+          {
+            title: 'Material and Build',
+            items: [
+              'Frame and legs: walnut or beech',
+              'Other woods: on request',
+              'Fabric: floral print fabric + velvet',
+              'Handmade in the workshop',
+              'Build time: 2 weeks',
+            ],
+          },
+          {
+            title: 'Dimensions (approximate)',
+            items: [
+              'Width: about 165 cm',
+              'Depth: about 70 cm',
+              'Height (with back): about 90 cm',
+              'Final size is set at order to suit your space.',
+            ],
+          },
+          {
+            title: 'Use',
+            items: [
+              'Living room: window or wall-side seating corner',
+              'Bedroom: foot of the bed or reading corner',
+              'Hallway / entry: an elegant seat',
+            ],
+          },
+          {
+            title: 'The Jizayn Difference',
+            items: [
+              'Built to order in the workshop',
+              'Wood type and fabric can be chosen',
+              'Domestic handwork, not a factory mould',
+              'Made in Turkey',
+            ],
+          },
+          {
+            title: 'Use and Care',
+            items: [
+              'Fabric: dry brush or low-suction vacuum. Do not rub with a wet cloth.',
+              'Wood: dry or slightly damp soft cloth. No chemicals.',
+              'Placement: keep out of direct sun, radiators and damp.',
+            ],
+          },
+        ],
+        packageContents: [
+          { text: '1 handmade floral print wooden sofa' },
+          { text: 'Round back bolster (with the sofa)' },
+          { text: 'Side table, rug and decor not included', included: false },
+        ],
+        importantNotes: [
+          { title: 'Price:', text: '150,000 TRY. Confirm shipping and VAT before you order.' },
+          { title: 'Build time:', text: 'About 2 weeks after order.' },
+          { title: 'Material:', text: 'Walnut or beech; other woods on request. The fabric is a printed fabric.' },
+          { title: 'Size:', text: 'Dimensions are approximate; the final size is confirmed at order.' },
+          { title: 'Images:', text: 'Images show the design. Wood tone, fabric pattern and color may vary with the order.' },
+          { title: 'Handmade:', text: 'Grain and tone variation is normal.' },
+        ],
+        careGuide: {
+          name: 'Wood-Frame Fabric Sofa Care',
+          description: 'Basic care for the wooden legs and fabric surface.',
+          steps: [
+            { name: 'Fabric cleaning', text: 'Dust regularly with a dry brush or low-suction vacuum. Blot spills at once with a dry cloth; do not rub.' },
+            { name: 'Wood care', text: 'Wipe legs and frame with a dry or slightly damp soft cloth. No abrasives or chemicals.' },
+            { name: 'Placement', text: 'Keep away from direct sun and radiators; fabric can fade and wood can crack.' },
+          ],
+        },
+        dimensions: 'About 165 x 70 x 90 cm (W x D x H)',
+        materials: 'Walnut or beech frame and legs (other woods on request), floral print fabric and velvet',
+        specifications: [
+          'Chaise-style sofa',
+          'Oval wood-framed back + round bolster',
+          'Turned wooden legs',
+          'Build time 2 weeks',
+        ],
+        sku: 'JIZAYN-KANEPE-001',
+        gtin: undefined,
+        availability: 'InStock',
+        priceRange: {
+          min: 4286,
+          max: 4286,
+          currency: 'USD'
+        },
+        shopierUrl: 'https://www.shopier.com/jizayn',
+        amazonUrl: undefined,
+        amazonOffer: undefined,
+        etsyUrl: undefined,
+        etsyOffer: undefined,
+        metaTitle: 'Handmade Floral Print Wooden Sofa, Walnut Details | Jizayn',
+        metaDescription: 'Handmade walnut or beech wooden sofa. Floral print fabric, velvet back, turned legs. About 165 x 70 x 90 cm. 2 weeks to build. 150,000 TRY.',
+        metaKeywords: ['wooden sofa', 'handmade sofa', 'walnut sofa', 'floral sofa', 'chaise sofa', 'Jizayn'],
+        faq: [
+          {
+            question: 'What wood is it made from?',
+            answer: 'Walnut or beech as standard. Other woods can be made on request.'
+          },
+          {
+            question: 'What is the fabric?',
+            answer: 'A floral print fabric; part of the back and seat is brown velvet.'
+          },
+          {
+            question: 'What are the dimensions?',
+            answer: 'About 165 cm wide, 70 cm deep, 90 cm high. The final size is confirmed at order.'
+          },
+          {
+            question: 'How long does it take?',
+            answer: 'Build time after order is about 2 weeks.'
+          },
+          {
+            question: 'What is the price?',
+            answer: 'The sofa is 150,000 TRY. Confirm shipping and VAT before you order.'
           }
         ],
         reviews: []

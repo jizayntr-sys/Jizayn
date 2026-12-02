@@ -2,6 +2,11 @@
 
 Son güncelleme: 2026-11-24
 
+## Oturum 2026-12-02
+- **Kanepe eklendi** (id: floral-walnut-sofa, sortOrder 6): görseller `public/images/products/Kanepe/jizayn-kanepe-*.webp` (kaynak PNG: `public/uploads/products/Jizayn Çiçek işlemeli ceviz detaylı kanepe/`). 150.000 TL, ceviz/kayın (diğer ağaçlar siparişe göre), baskı kumaş, 2 hafta; ölçü ~165x70x90 cm **tahmini** (kullanıcı resme göre tahmin istedi). TR slug `el-yapimi-cicek-desenli-ceviz-detayli-kanepe`, EN `handmade-floral-print-walnut-detail-sofa`.
+- **Ana sayfa öne çıkanlar** artık `isFeatured: true` filtresiyle çalışır (`app/[locale]/page.tsx`). Öne çıkanlar: kumiko-lamp, oak-coffee-table, solid-wood-library, floral-walnut-sofa. Akari ve Anka kuşu `isFeatured: false`.
+- Kütüphane ilk görseli `jizayn-kutuphane-klasik.webp`, atölye fotoğrafı 2. sırada.
+
 ## GitHub push notu (Cursor)
 Push başarısız olursa sebep: Git for Windows SSH ≠ Windows OpenSSH. Çözüm:
 `$env:GIT_SSH_COMMAND = 'C:/Windows/System32/OpenSSH/ssh.exe'` sonra `git push origin main`.
