@@ -11,6 +11,19 @@ import StaggerContainer from '@/components/StaggerContainer';
 import { ArrowRight } from 'lucide-react';
 import { BASE_URL } from '@/lib/constants';
 
+// Meta description kısa tutulur (~150-160 karakter). Uzun gövde metinleri
+// (productsPage.description / categoryDescription) sayfada gösterilmeye devam eder.
+function getProductsMetaDescription(locale: string, category: string, categoryName: string): string {
+  if (category !== 'all') {
+    return locale === 'tr'
+      ? `${categoryName} kategorisindeki el yapımı ahşap ürünleri keşfedin. Doğal ahşaptan, özenle tasarlanan Jizayn parçaları.`
+      : `Browse handmade ${categoryName} pieces by Jizayn, crafted from natural wood and designed with care.`;
+  }
+  return locale === 'tr'
+    ? "Jizayn'ın el yapımı masif ahşap mobilya, Kumiko masa lambası ve dekoratif ürün koleksiyonunu keşfedin. Doğal ahşaptan, özenle üretilmiştir."
+    : "Explore Jizayn's collection of handmade solid wood furniture, Kumiko table lamps and decorative pieces, crafted with care from natural wood.";
+}
+
 export async function generateMetadata({
   params,
   searchParams,
@@ -40,11 +53,7 @@ export async function generateMetadata({
     ? `${categoryName} | Jizayn` 
     : t('title');
     
-  const pageDescription = category !== 'all'
-    ? `${categoryName} ${t('categoryDescription')} ${t('title')} - Jizayn`
-    : locale === 'tr'
-    ? `${t('title')} ${t('description')} El yapımı ahşap dekorasyon ve mobilya ürünleri. Jizayn`
-    : `${t('title')} ${t('description')} Handmade wooden decoration and furniture products. Jizayn`;
+  const pageDescription = getProductsMetaDescription(locale, category, categoryName);
 
   // SEO Keywords
   const keywords = category !== 'all'
@@ -198,9 +207,7 @@ export default async function ProductsPage({
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
     name: category !== 'all' ? `${categoryName} - Jizayn` : t('title'),
-    description: category !== 'all'
-      ? `${categoryName} ${t('categoryDescription')} ${t('title')} - Jizayn`
-      : `${t('title')} ${t('description')} El yapımı ahşap dekorasyon ve mobilya ürünleri. Jizayn`,
+    description: getProductsMetaDescription(locale, category, categoryName),
     url: `${BASE_URL}/${locale === 'tr' ? 'tr/urunler' : 'en/products'}${category !== 'all' ? `?category=${category}` : ''}`,
     inLanguage: locale,
     mainEntity: {
