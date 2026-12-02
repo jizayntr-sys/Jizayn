@@ -1077,7 +1077,7 @@ const rawProducts: Product[] = [
       tr: {
         slug: 'el-yapimi-cekmece-masif-ahsap-orta-sehpa',
         name: 'El Yapımı Çekmeceli Masif Ahşap Orta Sehpa',
-        description: 'Altı çekmeceli, altında çıtalı raflı el yapımı masif ahşap orta sehpa. 100 x 70 x 50 cm. Meşe 40.000 TL, ladin 30.000 TL. Oturma odasında kitap, sepet ve günlük eşya için hem tabla hem gizli çekmece hem açık raf sunar.',
+        description: 'Altı çekmeceli, altında çıtalı raflı el yapımı masif ahşap orta sehpa. 100 x 70 x 50 cm. Oturma odasında kitap, sepet ve günlük eşya için hem tabla hem gizli çekmece hem açık raf sunar.',
         images: [
           {
             url: '/images/products/MeseSehpa/jizayn-orta-sehpa-yan-aci.webp',
@@ -1121,17 +1121,17 @@ const rawProducts: Product[] = [
           }
         ],
         video: undefined,
-        intro: 'El Yapımı Çekmeceli Masif Ahşap Orta Sehpa, oturma odasının ortasında hem tabla hem depolama isteyenler için üretilmiş bir sehpadır. Uzun yüzde altı çekmece, altında çıtalı açık raf vardır. Aynı model iki ağaçtan yapılır: meşe 40.000 TL, ladin 30.000 TL. Ölçü 100 x 70 x 50 cm.',
+        intro: 'El Yapımı Çekmeceli Masif Ahşap Orta Sehpa, oturma odasının ortasında hem tabla hem depolama isteyenler için üretilmiş bir sehpadır. Uzun yüzde altı çekmece, altında çıtalı açık raf vardır. Aynı model iki ağaçtan yapılır: meşe veya ladin. Ölçü 100 x 70 x 50 cm.',
         contentSections: [
           {
             title: 'Tasarım',
             body: 'Dikdörtgen tabla, ön yüzde eşit bölünmüş altı çekmece ve siyah yuvarlak kulplar. Çekmecelerin altında, sepet, kitap ve örtü için çıtalı bir alt raf durur. Düz tabla servis, kitap ve vazo için geniş bir yüzey bırakır.',
           },
           {
-            title: 'Ağaç Seçenekleri ve Fiyat',
+            title: 'Ağaç Seçenekleri',
             items: [
-              'Meşe: 40.000 TL',
-              'Ladin: 30.000 TL',
+              'Meşe',
+              'Ladin',
               'İki seçenek de aynı ölçü ve aynı çekmeceli formdadır',
               'Masif ahşapta damar ve ton farkı her parçada değişir',
             ],
@@ -1169,7 +1169,7 @@ const rawProducts: Product[] = [
           { text: 'Alt çıtalı raf' },
         ],
         importantNotes: [
-          { title: 'İki fiyat:', text: 'Ladin 30.000 TL, meşe 40.000 TL. Siparişte ağaç seçilir.' },
+          { title: 'Ağaç seçimi:', text: 'Meşe veya ladin. Siparişte ağaç seçilir. Fiyat için bize sorun.' },
           { title: 'El yapımı:', text: 'Damar ve renk tonu her parçada biraz değişir. Bu fark kusur değildir.' },
           { title: 'Ölçü:', text: '100 x 70 x 50 cm (uzunluk x genişlik x yükseklik). Yerleştirmeden önce alanı ölçün.' },
           { title: 'Doğal ahşap:', text: 'Mevsimle çok hafif çalışabilir. Aşırı kuru veya ıslak ortamda bırakmayın.' },
@@ -1205,12 +1205,12 @@ const rawProducts: Product[] = [
         etsyUrl: undefined,
         etsyOffer: undefined,
         metaTitle: 'El Yapımı Çekmeceli Masif Ahşap Orta Sehpa 100 cm | Jizayn',
-        metaDescription: 'Altı çekmeceli, alt raflı el yapımı masif ahşap orta sehpa. 100 x 70 x 50 cm. Meşe 40.000 TL, ladin 30.000 TL. Oturma odası için Jizayn.',
+        metaDescription: 'Altı çekmeceli, alt raflı el yapımı masif ahşap orta sehpa. 100 x 70 x 50 cm. Oturma odası için Jizayn.',
         metaKeywords: ['meşe sehpa', 'orta sehpa', 'çekmeceli sehpa', 'masif ahşap sehpa', 'ladin sehpa', 'el yapımı sehpa', 'Jizayn'],
         faq: [
           {
-            question: 'Meşe ve ladin fiyatı nedir?',
-            answer: 'Aynı modelde meşe 40.000 TL, ladin 30.000 TL. Siparişte ağaç seçilir.'
+            question: 'Fiyat nedir?',
+            answer: 'Fiyat ağaç türüne (meşe veya ladin) göre değişir. Güncel fiyat için bize sorun. Siparişte ağaç seçilir.'
           },
           {
             question: 'Ölçüleri nedir?',
@@ -1230,7 +1230,7 @@ const rawProducts: Product[] = [
       en: {
         slug: 'handmade-solid-wood-drawer-coffee-table',
         name: 'Handmade Solid Wood Drawer Coffee Table',
-        description: 'Handmade solid wood coffee table with six drawers and a slatted lower shelf. 100 x 70 x 50 cm. Spruce from $857, oak $1,143 (30,000 and 40,000 TRY on Shopier). A living-room table with a clear top, closed storage and an open shelf.',
+        description: 'Handmade solid wood coffee table with six drawers and a slatted lower shelf. 100 x 70 x 50 cm. A living-room table with a clear top, closed storage and an open shelf.',
         images: [
           {
             url: '/images/products/MeseSehpa/jizayn-orta-sehpa-yan-aci.webp',
@@ -1274,17 +1274,17 @@ const rawProducts: Product[] = [
           }
         ],
         video: undefined,
-        intro: 'The Handmade Solid Wood Drawer Coffee Table is built for a living room that needs both a clear top and storage. Six drawers run along the long side, with a slatted shelf underneath. The same form is made in two woods: spruce at $857 (30,000 TRY) and oak at $1,143 (40,000 TRY). Size is 100 x 70 x 50 cm.',
+        intro: 'The Handmade Solid Wood Drawer Coffee Table is built for a living room that needs both a clear top and storage. Six drawers run along the long side, with a slatted shelf underneath. The same form is made in two woods: spruce and oak. Size is 100 x 70 x 50 cm.',
         contentSections: [
           {
             title: 'Design',
             body: 'A rectangular top, six equal drawers on the long face and round black knobs. Below the drawers, a slatted shelf holds baskets, books and throws. The top stays open for a tray, a vase or a stack of books.',
           },
           {
-            title: 'Wood Options and Price',
+            title: 'Wood Options',
             items: [
-              'Spruce: $857 (30,000 TRY on Shopier)',
-              'Oak: $1,143 (40,000 TRY on Shopier)',
+              'Spruce',
+              'Oak',
               'Both options share the same size and the same six-drawer form',
               'Grain and tone vary from piece to piece in solid wood',
             ],
@@ -1322,7 +1322,7 @@ const rawProducts: Product[] = [
           { text: 'Slatted lower shelf' },
         ],
         importantNotes: [
-          { title: 'Two prices:', text: 'Spruce $857 (30,000 TRY), oak $1,143 (40,000 TRY). The wood is chosen when you order. Shopier charges in Turkish lira.' },
+          { title: 'Wood choice:', text: 'Spruce or oak. The wood is chosen when you order. Ask us for the price.' },
           { title: 'Handmade:', text: 'Grain and colour shift slightly from piece to piece. That variation is not a defect.' },
           { title: 'Size:', text: '100 x 70 x 50 cm (length x width x height). Measure the spot before you place it.' },
           { title: 'Solid wood:', text: 'It can move slightly with the seasons. Do not leave it in a very dry or very damp room.' },
@@ -1358,12 +1358,12 @@ const rawProducts: Product[] = [
         etsyUrl: undefined,
         etsyOffer: undefined,
         metaTitle: 'Handmade Solid Wood Drawer Coffee Table 100 cm | Jizayn',
-        metaDescription: 'Handmade solid wood coffee table with six drawers and a lower shelf. 100 x 70 x 50 cm. Spruce from $857, oak $1,143. Made by Jizayn.',
+        metaDescription: 'Handmade solid wood coffee table with six drawers and a lower shelf. 100 x 70 x 50 cm. Made by Jizayn.',
         metaKeywords: ['oak coffee table', 'solid wood coffee table', 'drawer coffee table', 'spruce coffee table', 'handmade coffee table', 'living room table', 'Jizayn'],
         faq: [
           {
-            question: 'What do oak and spruce cost?',
-            answer: 'Spruce is $857 and oak is $1,143. On Shopier those prices are 30,000 TRY and 40,000 TRY. You choose the wood when you order.'
+            question: 'How much does it cost?',
+            answer: 'The price depends on the wood (spruce or oak). Ask us for the current price. You choose the wood when you order.'
           },
           {
             question: 'What are the dimensions?',
@@ -1399,7 +1399,7 @@ const rawProducts: Product[] = [
       tr: {
         slug: 'el-yapimi-masif-ahsap-kutuphane',
         name: 'El Yapımı Masif Ahşap Kütüphane',
-        description: 'İki gövdeli el yapımı masif ladin kütüphane. Üstte açık raflar, altta iki çekmece ve panjurlu kapaklı dolap. 200 cm en, 230 cm yükseklik, alt derinlik 50 cm, üst derinlik 35 cm. Arka panel kavak kontraplak. Yapım süresi yaklaşık 6 hafta. Fiyat 130.000 TL (kargo ve KDV hariç).',
+        description: 'İki gövdeli el yapımı masif ladin kütüphane. Üstte açık raflar, altta iki çekmece ve panjurlu kapaklı dolap. 200 cm en, 230 cm yükseklik, alt derinlik 50 cm, üst derinlik 35 cm. Arka panel kavak kontraplak. Yapım süresi yaklaşık 6 hafta.',
         images: [
           {
             url: '/images/products/Kutuphane/jizayn-kutuphane-klasik.webp',
@@ -1510,7 +1510,7 @@ const rawProducts: Product[] = [
           { text: 'Montaj / sabitleme aparatı dahil değildir', included: false },
         ],
         importantNotes: [
-          { title: 'Fiyat:', text: '130.000 TL — kargo ve KDV hariçtir. Güncel toplam için iletişime geçin.' },
+          { title: 'Fiyat:', text: 'Fiyat için bize sorun.' },
           { title: 'Yapım süresi:', text: 'Sipariş sonrası yaklaşık 6 hafta.' },
           { title: 'Malzeme:', text: 'Gövde masif ladin, arka panel kavak kontraplak.' },
           { title: 'Görseller:', text: 'Atölye fotoğrafı gerçek üründür. Ortam görselleri tasarımı farklı ahşap tonlarında gösterir; sipariş ladin gövdeye göredir.' },
@@ -1548,12 +1548,12 @@ const rawProducts: Product[] = [
         etsyUrl: undefined,
         etsyOffer: undefined,
         metaTitle: 'El Yapımı Masif Ahşap Kütüphane 200×230 cm | Jizayn',
-        metaDescription: 'Masif ladin el yapımı kütüphane. 200 cm en, 230 cm yükseklik, alt 50 cm / üst 35 cm derinlik. İki çekmece, panjurlu alt dolap. Yapım ~6 hafta. 130.000 TL kargo ve KDV hariç.',
+        metaDescription: 'Masif ladin el yapımı kütüphane. 200 cm en, 230 cm yükseklik, alt 50 cm / üst 35 cm derinlik. İki çekmece, panjurlu alt dolap. Yapım ~6 hafta.',
         metaKeywords: ['ahşap kütüphane', 'masif kütüphane', 'el yapımı kitaplık', 'ladin kütüphane', 'dolaplı kitaplık', 'Jizayn'],
         faq: [
           {
-            question: 'Fiyata kargo ve KDV dahil mi?',
-            answer: 'Hayır. Listelenen 130.000 TL kargo ve KDV hariçtir. Toplam tutar için sipariş öncesi teyit alın.'
+            question: 'Fiyat nedir?',
+            answer: 'Güncel fiyat için bize sorun. Ölçü ve ağaç seçimine göre netleşir.'
           },
           {
             question: 'Hangi ağaçtan yapılıyor?',
@@ -1577,7 +1577,7 @@ const rawProducts: Product[] = [
       en: {
         slug: 'handmade-solid-wood-library-bookcase',
         name: 'Handmade Solid Wood Library Bookcase',
-        description: 'Handmade two-bay solid spruce library. Open upper shelves, two drawers and louvered cupboard doors below. 200 cm wide, 230 cm high, lower depth 50 cm, upper depth 35 cm. Poplar plywood back. About 6 weeks to build. Price 130,000 TRY excluding shipping and VAT.',
+        description: 'Handmade two-bay solid spruce library. Open upper shelves, two drawers and louvered cupboard doors below. 200 cm wide, 230 cm high, lower depth 50 cm, upper depth 35 cm. Poplar plywood back. About 6 weeks to build.',
         images: [
           {
             url: '/images/products/Kutuphane/jizayn-kutuphane-klasik.webp',
@@ -1688,7 +1688,7 @@ const rawProducts: Product[] = [
           { text: 'Mounting / anchoring hardware not included', included: false },
         ],
         importantNotes: [
-          { title: 'Price:', text: '130,000 TRY — shipping and VAT not included. Confirm the total before you order.' },
+          { title: 'Price:', text: 'Ask us for the price.' },
           { title: 'Build time:', text: 'About 6 weeks after order.' },
           { title: 'Material:', text: 'Solid spruce body, poplar plywood back.' },
           { title: 'Images:', text: 'The workshop photo is the real piece. Lifestyle shots show the design in other wood tones; the ordered body is spruce.' },
@@ -1726,12 +1726,12 @@ const rawProducts: Product[] = [
         etsyUrl: undefined,
         etsyOffer: undefined,
         metaTitle: 'Handmade Solid Wood Library Bookcase 200×230 cm | Jizayn',
-        metaDescription: 'Handmade solid spruce library. 200 cm wide, 230 cm high, lower depth 50 cm / upper 35 cm. Two drawers, louvered cupboard. About 6 weeks to build. 130,000 TRY excl. shipping and VAT.',
+        metaDescription: 'Handmade solid spruce library. 200 cm wide, 230 cm high, lower depth 50 cm / upper 35 cm. Two drawers, louvered cupboard. About 6 weeks to build.',
         metaKeywords: ['wood library', 'solid wood bookcase', 'handmade bookcase', 'spruce library', 'cabinet bookcase', 'Jizayn'],
         faq: [
           {
-            question: 'Does the price include shipping and VAT?',
-            answer: 'No. The listed 130,000 TRY excludes shipping and VAT. Confirm the total before you order.'
+            question: 'What is the price?',
+            answer: 'Ask us for the current price. It is confirmed by size and wood choice.'
           },
           {
             question: 'What wood is it made from?',
@@ -1771,7 +1771,7 @@ const rawProducts: Product[] = [
       tr: {
         slug: 'el-yapimi-cicek-desenli-ceviz-detayli-kanepe',
         name: 'El Yapımı Çiçek Desenli Ceviz Detaylı Kanepe',
-        description: 'El yapımı ahşap iskeletli, çiçek desenli baskı kumaşlı kanepe. Oval ahşap çerçeveli kadife sırt, yuvarlak yastık ve torna ceviz ayaklar. Ceviz veya kayın; diğer ağaçlar siparişe göre. Yaklaşık 165 x 70 x 90 cm. Yapım süresi 2 hafta. Fiyat 150.000 TL.',
+        description: 'El yapımı ahşap iskeletli, çiçek desenli baskı kumaşlı kanepe. Oval ahşap çerçeveli kadife sırt, yuvarlak yastık ve torna ceviz ayaklar. Ceviz veya kayın; diğer ağaçlar siparişe göre. Yaklaşık 165 x 70 x 90 cm. Yapım süresi 2 hafta.',
         images: [
           {
             url: '/images/products/Kanepe/jizayn-kanepe-on-gorunum.webp',
@@ -1857,7 +1857,7 @@ const rawProducts: Product[] = [
           { text: 'Yan sehpa, halı ve dekor ürünleri dahil değildir', included: false },
         ],
         importantNotes: [
-          { title: 'Fiyat:', text: '150.000 TL. Kargo ve KDV durumu için sipariş öncesi teyit alın.' },
+          { title: 'Fiyat:', text: 'Fiyat için bize sorun.' },
           { title: 'Yapım süresi:', text: 'Sipariş sonrası yaklaşık 2 hafta.' },
           { title: 'Malzeme:', text: 'Ceviz veya kayın ahşap; diğer ağaçlar siparişe göre. Kumaş baskı kumaştır.' },
           { title: 'Ölçü:', text: 'Ölçüler yaklaşıktır; kesin ölçü sipariş sırasında netleştirilir.' },
@@ -1895,7 +1895,7 @@ const rawProducts: Product[] = [
         etsyUrl: undefined,
         etsyOffer: undefined,
         metaTitle: 'El Yapımı Çiçek Desenli Ahşap Kanepe, Ceviz Detaylı | Jizayn',
-        metaDescription: 'Ceviz veya kayın el yapımı ahşap kanepe. Çiçek desenli baskı kumaş, kadife sırt, torna ayaklar. Yaklaşık 165 x 70 x 90 cm. Yapım 2 hafta. 150.000 TL.',
+        metaDescription: 'Ceviz veya kayın el yapımı ahşap kanepe. Çiçek desenli baskı kumaş, kadife sırt, torna ayaklar. Yaklaşık 165 x 70 x 90 cm. Yapım 2 hafta.',
         metaKeywords: ['ahşap kanepe', 'el yapımı kanepe', 'ceviz kanepe', 'çiçek desenli kanepe', 'şezlong kanepe', 'Jizayn'],
         faq: [
           {
@@ -1916,7 +1916,7 @@ const rawProducts: Product[] = [
           },
           {
             question: 'Fiyat nedir?',
-            answer: 'Kanepe 150.000 TL. Kargo ve KDV durumu için sipariş öncesi teyit alın.'
+            answer: 'Güncel fiyat için bize sorun. Ağaç türü ve ölçüye göre netleşir.'
           }
         ],
         reviews: []
@@ -1924,7 +1924,7 @@ const rawProducts: Product[] = [
       en: {
         slug: 'handmade-floral-print-walnut-detail-sofa',
         name: 'Handmade Floral Print Sofa with Walnut Details',
-        description: 'Handmade wooden-frame sofa with floral print fabric. Oval wood-framed velvet back, round bolster and turned walnut legs. Walnut or beech; other woods on request. About 165 x 70 x 90 cm. Build time 2 weeks. Price 150,000 TRY.',
+        description: 'Handmade wooden-frame sofa with floral print fabric. Oval wood-framed velvet back, round bolster and turned walnut legs. Walnut or beech; other woods on request. About 165 x 70 x 90 cm. Build time 2 weeks.',
         images: [
           {
             url: '/images/products/Kanepe/jizayn-kanepe-on-gorunum.webp',
@@ -2010,7 +2010,7 @@ const rawProducts: Product[] = [
           { text: 'Side table, rug and decor not included', included: false },
         ],
         importantNotes: [
-          { title: 'Price:', text: '150,000 TRY. Confirm shipping and VAT before you order.' },
+          { title: 'Price:', text: 'Ask us for the price.' },
           { title: 'Build time:', text: 'About 2 weeks after order.' },
           { title: 'Material:', text: 'Walnut or beech; other woods on request. The fabric is a printed fabric.' },
           { title: 'Size:', text: 'Dimensions are approximate; the final size is confirmed at order.' },
@@ -2048,7 +2048,7 @@ const rawProducts: Product[] = [
         etsyUrl: undefined,
         etsyOffer: undefined,
         metaTitle: 'Handmade Floral Print Wooden Sofa, Walnut Details | Jizayn',
-        metaDescription: 'Handmade walnut or beech wooden sofa. Floral print fabric, velvet back, turned legs. About 165 x 70 x 90 cm. 2 weeks to build. 150,000 TRY.',
+        metaDescription: 'Handmade walnut or beech wooden sofa. Floral print fabric, velvet back, turned legs. About 165 x 70 x 90 cm. 2 weeks to build.',
         metaKeywords: ['wooden sofa', 'handmade sofa', 'walnut sofa', 'floral sofa', 'chaise sofa', 'Jizayn'],
         faq: [
           {
@@ -2069,7 +2069,7 @@ const rawProducts: Product[] = [
           },
           {
             question: 'What is the price?',
-            answer: 'The sofa is 150,000 TRY. Confirm shipping and VAT before you order.'
+            answer: 'Ask us for the current price. It depends on the wood and size.'
           }
         ],
         reviews: []

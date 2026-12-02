@@ -7,6 +7,8 @@ Son güncelleme: 2026-11-24
 - **Ana sayfa öne çıkanlar** artık `isFeatured: true` filtresiyle çalışır (`app/[locale]/page.tsx`). Öne çıkanlar: kumiko-lamp, oak-coffee-table, solid-wood-library, floral-walnut-sofa. Akari ve Anka kuşu `isFeatured: false`.
 - Kütüphane ilk görseli `jizayn-kutuphane-klasik.webp`, atölye fotoğrafı 2. sırada.
 
+- **Fiyatlar gizlendi (2026-12-02, kullanıcı kararı):** `utils/currency.ts` içinde `SHOW_PRICES = false`. Kartlar/detay/OG görseli `Fiyat Sorunuz` / `Ask for Price` yazar; JSON-LD `offers` fiyatı, `product:price` meta, fiyat filtresi/sıralaması ve Google Shopping feed (boş) kapalı. `priceRange` verisi `data/products.ts`'te duruyor; metin/SSS/meta içindeki fiyat cümleleri silindi. Geri açmak için flag'i true yap + metinlere fiyat ekle.
+
 ## GitHub push notu (Cursor)
 Push başarısız olursa sebep: Git for Windows SSH ≠ Windows OpenSSH. Çözüm:
 `$env:GIT_SSH_COMMAND = 'C:/Windows/System32/OpenSSH/ssh.exe'` sonra `git push origin main`.

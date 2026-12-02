@@ -136,6 +136,18 @@ export function formatLocalizedPrice(amount: number, baseCurrency: string, local
   return formatPrice(converted, target, locale);
 }
 
+/**
+ * Fiyatlar sitede gösterilsin mi?
+ * false: tüm fiyatlar gizlenir, yerine 'Fiyat Sorunuz' yazılır; yapılandırılmış veri,
+ * Open Graph ve ürün feed'ine fiyat basılmaz; fiyat filtresi/sıralaması kapanır.
+ * Fiyatları geri açmak için true yapın (veri data/products.ts'te durur).
+ */
+export const SHOW_PRICES: boolean = false;
+
+export function getPriceOnRequestLabel(locale: string): string {
+  return locale === 'tr' ? 'Fiyat Sorunuz' : 'Ask for Price';
+}
+
 /** min ve max farklıysa "30.000 TL – 40.000 TL" biçiminde gösterir. */
 export function formatLocalizedPriceRange(
   min: number,
@@ -143,6 +155,7 @@ export function formatLocalizedPriceRange(
   baseCurrency: string,
   locale: string
 ): string {
+  if (!SHOW_PRICES) return getPriceOnRequestLabel(locale);
   const minLabel = formatLocalizedPrice(min, baseCurrency, locale);
   if (max == null || max === min) return minLabel;
   const maxLabel = formatLocalizedPrice(max, baseCurrency, locale);

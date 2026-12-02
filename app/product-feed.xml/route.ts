@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { getAllProducts } from '@/data/products';
 import { routing } from '@/i18n/routing';
+import { SHOW_PRICES } from '@/utils/currency';
 
 // Force dynamic rendering - don't try to prerender at build time
 export const dynamic = 'force-dynamic';
@@ -68,6 +69,9 @@ export async function GET() {
       // Ana görsel
       const mainImage = productData.images[0];
       if (!mainImage) return null;
+
+      // Fiyatlar gizliyken (SHOW_PRICES=false) feed'e ürün basılmaz
+      if (!SHOW_PRICES) return null;
 
       // Determine price and link from offers, with fallbacks
       const offer = productData.amazonOffer || productData.etsyOffer;

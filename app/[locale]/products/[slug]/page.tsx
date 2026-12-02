@@ -7,7 +7,7 @@ import { Link } from '@/i18n/navigation';
 import { routing } from '@/i18n/routing';
 import { pathnames } from '@/i18n/pathnames';
 import { getProductBySlug, getAllProducts } from '@/data/products';
-import { formatLocalizedPriceRange, getLocalizedPriceParts } from '@/utils/currency';
+import { formatLocalizedPriceRange, getLocalizedPriceParts, SHOW_PRICES } from '@/utils/currency';
 import StockNotificationForm from '@/components/StockNotificationForm';
 import ProductGallery from '@/components/ProductGallery';
 import ProductVideo from '@/components/ProductVideo';
@@ -120,7 +120,7 @@ export async function generateMetadata({
       type: 'website',
       locale: ogLocale,
       alternateLocale: [alternateLocale],
-      ...(productData.priceRange && {
+      ...(SHOW_PRICES && productData.priceRange && {
         'product:price:amount': getLocalizedPriceParts(productData.priceRange.min, productData.priceRange.currency, locale).price.toString(),
         'product:price:currency': getLocalizedPriceParts(productData.priceRange.min, productData.priceRange.currency, locale).currency,
       }),
@@ -137,8 +137,10 @@ export async function generateMetadata({
       site: '@jizayn',
     },
     other: {
-      'product:price:amount': getLocalizedPriceParts(productData.priceRange.min, productData.priceRange.currency, locale).price.toString(),
-      'product:price:currency': getLocalizedPriceParts(productData.priceRange.min, productData.priceRange.currency, locale).currency,
+      ...(SHOW_PRICES && {
+        'product:price:amount': getLocalizedPriceParts(productData.priceRange.min, productData.priceRange.currency, locale).price.toString(),
+        'product:price:currency': getLocalizedPriceParts(productData.priceRange.min, productData.priceRange.currency, locale).currency,
+      }),
       'product:availability': productData.availability === 'InStock' ? 'in stock' : 'out of stock',
       'product:condition': 'new',
       'product:brand': product.brand.name,
@@ -262,9 +264,11 @@ export default async function ProductDetailPage({
     }),
     offers: {
       '@type': 'Offer',
-      price: getLocalizedPriceParts(productData.priceRange.min, productData.priceRange.currency, locale).price,
-      priceCurrency: getLocalizedPriceParts(productData.priceRange.min, productData.priceRange.currency, locale).currency,
-      priceValidUntil: new Date(Date.now() + 365 * 24 * 60 * 60 * 1000).toISOString().split('T')[0], // 1 yıl sonrası
+      ...(SHOW_PRICES && {
+        price: getLocalizedPriceParts(productData.priceRange.min, productData.priceRange.currency, locale).price,
+        priceCurrency: getLocalizedPriceParts(productData.priceRange.min, productData.priceRange.currency, locale).currency,
+        priceValidUntil: new Date(Date.now() + 365 * 24 * 60 * 60 * 1000).toISOString().split('T')[0], // 1 yıl sonrası
+      }),
       availability: availabilityMap[productData.availability as keyof typeof availabilityMap] || 'https://schema.org/InStock',
       url: productData.shopierUrl || productUrl,
       itemCondition: 'https://schema.org/NewCondition',
@@ -282,7 +286,7 @@ export default async function ProductDetailPage({
         name: 'Jizayn',
         url: BASE_URL,
       },
-      ...(productData.priceRange.max && productData.priceRange.max !== productData.priceRange.min && {
+      ...(SHOW_PRICES && productData.priceRange.max && productData.priceRange.max !== productData.priceRange.min && {
         priceSpecification: {
           '@type': 'UnitPriceSpecification',
           price: getLocalizedPriceParts(productData.priceRange.min, productData.priceRange.currency, locale).price,

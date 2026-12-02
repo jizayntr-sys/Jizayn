@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import { Link } from '@/i18n/navigation';
 import { routing } from '@/i18n/routing';
 import { getAllProducts } from '@/data/products';
-import { formatLocalizedPriceRange } from '@/utils/currency';
+import { formatLocalizedPriceRange, SHOW_PRICES } from '@/utils/currency';
 import { getTranslations } from 'next-intl/server';
 import ProductFilters from '@/components/ProductFilters';
 import FadeIn from '@/components/FadeIn';
@@ -75,8 +75,8 @@ export async function generateMetadata({
   // (noindex ile farklı canonical'ın çakışmaması için canonical kendine döner).
   const metaSearch = typeof resolvedSearchParams.search === 'string'
     ? resolvedSearchParams.search.toLocaleLowerCase(locale) : '';
-  const metaMinPrice = Number(resolvedSearchParams.minPrice) || 0;
-  const metaMaxPrice = Number(resolvedSearchParams.maxPrice) || Infinity;
+  const metaMinPrice = SHOW_PRICES ? Number(resolvedSearchParams.minPrice) || 0 : 0;
+  const metaMaxPrice = SHOW_PRICES ? Number(resolvedSearchParams.maxPrice) || Infinity : Infinity;
   const hasActiveFilter = category !== 'all' || !!metaSearch || metaMinPrice > 0 || metaMaxPrice !== Infinity;
 
   let metaMatchCount = 0;
@@ -151,8 +151,8 @@ export default async function ProductsPage({
   const category = typeof resolvedSearchParams.category === 'string' ? resolvedSearchParams.category : 'all';
   const sort = typeof resolvedSearchParams.sort === 'string' ? resolvedSearchParams.sort : 'newest';
   const searchQuery = typeof resolvedSearchParams.search === 'string' ? resolvedSearchParams.search.toLocaleLowerCase(locale) : '';
-  const minPrice = Number(resolvedSearchParams.minPrice) || 0;
-  const maxPrice = Number(resolvedSearchParams.maxPrice) || Infinity;
+  const minPrice = SHOW_PRICES ? Number(resolvedSearchParams.minPrice) || 0 : 0;
+  const maxPrice = SHOW_PRICES ? Number(resolvedSearchParams.maxPrice) || Infinity : Infinity;
 
   // Tüm ürünleri getir
   let allProducts: Awaited<ReturnType<typeof getAllProducts>> = [];
@@ -189,9 +189,9 @@ export default async function ProductsPage({
     const priceA = a.locales[locale as keyof typeof a.locales]?.priceRange.min || 0;
     const priceB = b.locales[locale as keyof typeof b.locales]?.priceRange.min || 0;
 
-    if (sort === 'priceAsc') {
+    if (SHOW_PRICES && sort === 'priceAsc') {
       return priceA - priceB;
-    } else if (sort === 'priceDesc') {
+    } else if (SHOW_PRICES && sort === 'priceDesc') {
       return priceB - priceA;
     }
     
@@ -302,7 +302,7 @@ export default async function ProductsPage({
 
       {/* İçerik */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 -mt-10 sm:-mt-14 relative z-10">
-        <ProductFilters />
+        {SHOW_PRICES && <ProductFilters />}
 
         {filteredProducts.length > 0 && (
           <h2 className="text-lg sm:text-xl font-semibold text-stone-800 mt-8 mb-6">
