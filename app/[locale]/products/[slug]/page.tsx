@@ -21,6 +21,13 @@ function stripHtml(input: string): string {
   return input.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
 }
 
+// Yapısal veride (JSON-LD) görsel URL'leri mutlak olmalı.
+function toAbsoluteUrl(url: string): string {
+  if (!url) return '';
+  if (/^https?:\/\//i.test(url)) return url;
+  return `${BASE_URL}${url.startsWith('/') ? '' : '/'}${url}`;
+}
+
 export async function generateMetadata({
   params,
 }: {
@@ -226,8 +233,8 @@ export default async function ProductDetailPage({
     mainEntityOfPage: productUrl,
     image: images.map((img) => ({
       '@type': 'ImageObject',
-      url: img.url,
-      contentUrl: img.url,
+      url: toAbsoluteUrl(img.url),
+      contentUrl: toAbsoluteUrl(img.url),
       caption: img.alt,
     })),
     sku: productData.sku || product.id,
@@ -425,9 +432,7 @@ export default async function ProductDetailPage({
   // Yapım/tanıtım videosu — yalnızca veride video varsa
   const videoUrl = productData.video;
   const firstImageUrl = images[0]?.url || '';
-  const videoThumbnail = firstImageUrl.startsWith('http')
-    ? firstImageUrl
-    : `${BASE_URL}${firstImageUrl}`;
+  const videoThumbnail = toAbsoluteUrl(firstImageUrl);
   const videoName = locale === 'tr'
     ? `${productData.name} - Tanıtım ve Yapım Videosu`
     : `${productData.name} - Showcase & Making Video`;

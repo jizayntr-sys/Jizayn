@@ -180,7 +180,7 @@
       },
       "shipping": {
         "title": "Shipping and Delivery",
-        "info": "All orders are carefully packaged and shipped within 2-5 business days. Free shipping on orders over 1000 TRY. Your product arrives undamaged with special packaging."
+        "info": "Delivery depends on the size of the piece and what we agree with you: a courier company, a freight van, or delivery in our own van. You can also collect it from the workshop. Delivery time and cost are agreed before you order."
       },
       "commonFaqs": {
         "title": "Frequently Asked Questions",
@@ -190,7 +190,7 @@
         },
         "q2": {
           "question": "What types of wood are used?",
-          "answer": "We use quality wood types such as oak, walnut, beech and pine in our products. Each wood has its own unique texture and color."
+          "answer": "The wood depends on the product and is listed under materials on each product page. On some products you can choose the wood when you order. Each wood has its own texture and color."
         },
         "q3": {
           "question": "Can I order custom sizes?",
@@ -201,12 +201,12 @@
           "answer": "Our products are treated with natural oils but are not waterproof. Avoid contact with water and do not use in humid environments."
         },
         "q5": {
-          "question": "How long does shipping take?",
-          "answer": "Products in stock are shipped within 2-5 business days. Delivery time for custom orders is 2-4 weeks."
+          "question": "How is delivery handled?",
+          "answer": "Delivery depends on the size of the piece and what we agree with you: a courier company, a freight van, or delivery in our own van. You can also collect it from the workshop. Delivery time and cost are agreed before you order."
         },
         "q6": {
-          "question": "Can I return or exchange?",
-          "answer": "You can return/exchange within 14 days after receiving the product if it is unused and in its original packaging. Please review the terms of use for details."
+          "question": "Can I return a product?",
+          "answer": "Yes. We accept returns within 2 weeks of delivery. Please review the terms of use for details and exceptions."
         },
         "q7": {
           "question": "What is Kumiko technique and how is it made?",

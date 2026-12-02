@@ -44,6 +44,7 @@ export async function generateMetadata({
       url: `${baseUrl}/${locale}${localizedPath}`,
       locale: ogLocale,
       alternateLocale: [alternateLocale],
+      images: [{ url: `${baseUrl}/og-image.png`, width: 1200, height: 630, alt: 'Jizayn' }],
     },
   };
 }

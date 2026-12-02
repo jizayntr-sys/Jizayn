@@ -180,7 +180,7 @@
       },
       "shipping": {
         "title": "Kargo ve Teslimat",
-        "info": "Tüm siparişler özenle paketlenir ve 2-5 iş günü içinde kargoya verilir. Ücretsiz kargo 1000 TL üzeri siparişlerde geçerlidir. Özel paketleme ile ürününüz hasarsız ulaşır."
+        "info": "Teslimat şekli ürünün boyutuna ve anlaşmamıza göre belirlenir: kargo firması, nakliye kamyoneti veya kendi kamyonetimizle gönderim. İsterseniz ürünü atölyeden kendiniz de teslim alabilirsiniz. Teslimat süresi ve ücreti sipariş öncesinde birlikte netleştirilir."
       },
       "commonFaqs": {
         "title": "Sıkça Sorulan Sorular",
@@ -190,7 +190,7 @@
         },
         "q2": {
           "question": "Hangi ahşap türleri kullanılıyor?",
-          "answer": "Ürünlerimizde meşe, ceviz, kayın ve çam gibi kaliteli ahşap türleri kullanılır. Her ahşabın kendine özgü dokusu ve rengi vardır."
+          "answer": "Kullanılan ahşap türü ürüne göre değişir ve her ürün sayfasında malzeme bilgisinde belirtilir. Bazı ürünlerde sipariş sırasında ahşap türünü seçebilirsiniz. Her ahşabın kendine özgü dokusu ve rengi vardır."
         },
         "q3": {
           "question": "Özel ölçülerde sipariş verebilir miyim?",
@@ -201,12 +201,12 @@
           "answer": "Ürünlerimiz doğal yağlar ile emprenye edilir ancak su geçirmez değildir. Su ile temas ettirmekten kaçının, nemli ortamlarda kullanmayın."
         },
         "q5": {
-          "question": "Kargo süresi ne kadar?",
-          "answer": "Stokta bulunan ürünler 2-5 iş günü içinde kargoya verilir. Özel siparişler için teslimat süresi 2-4 hafta arasındadır."
+          "question": "Teslimat nasıl yapılıyor?",
+          "answer": "Teslimat şekli ürünün boyutuna ve anlaşmamıza göre belirlenir: kargo firması, nakliye kamyoneti veya kendi kamyonetimizle gönderim. İsterseniz ürünü atölyeden kendiniz de teslim alabilirsiniz. Teslimat süresi ve ücreti sipariş öncesinde birlikte netleştirilir."
         },
         "q6": {
-          "question": "İade ve değişim yapabilir miyim?",
-          "answer": "Ürün teslim aldıktan sonra 14 gün içinde, kullanılmamış ve orijinal ambalajında ise iade/değişim yapabilirsiniz. Detaylar için kullanım koşullarını inceleyin."
+          "question": "İade yapabilir miyim?",
+          "answer": "Evet. Ürünü teslim aldıktan sonra 2 hafta içinde iade kabul ediyoruz. Ayrıntılar ve istisnalar için kullanım koşullarını inceleyin."
         },
         "q7": {
           "question": "Kumiko tekniği nedir ve nasıl yapılır?",

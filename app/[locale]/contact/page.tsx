@@ -33,6 +33,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       locale: ogLocale,
       alternateLocale: [alternateLocale],
       type: 'website',
+      images: [{ url: `${BASE_URL}/og-image.png`, width: 1200, height: 630, alt: 'Jizayn' }],
     },
   };
 }
