@@ -268,6 +268,15 @@ export default async function ProductDetailPage({
       availability: availabilityMap[productData.availability as keyof typeof availabilityMap] || 'https://schema.org/InStock',
       url: productData.shopierUrl || productUrl,
       itemCondition: 'https://schema.org/NewCondition',
+      // İade: yalnızca Türkiye, teslimattan sonra 2 hafta, iade kargosunu müşteri öder.
+      // Kargo (shippingDetails) bilerek eklenmez: yöntem ürün boyutuna ve anlaşmaya göre değişir.
+      hasMerchantReturnPolicy: {
+        '@type': 'MerchantReturnPolicy',
+        applicableCountry: 'TR',
+        returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+        merchantReturnDays: 14,
+        returnFees: 'https://schema.org/ReturnShippingFees',
+      },
       seller: {
         '@type': 'Organization',
         name: 'Jizayn',
