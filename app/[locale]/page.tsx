@@ -85,7 +85,7 @@ export default async function HomePage() {
   let featuredProducts: Awaited<ReturnType<typeof getAllProducts>> = [];
   try {
     const allProducts = await getAllProducts();
-    featuredProducts = allProducts.slice(0, 8);
+    featuredProducts = allProducts.filter((p) => p.isFeatured).slice(0, 8);
   } catch (error) {
     console.error('Error fetching products for homepage:', error);
     // Continue with empty products array

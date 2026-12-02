@@ -394,7 +394,7 @@ const rawProducts: Product[] = [
       url: 'https://www.jizayn.com',
       logo: 'https://www.jizayn.com/JizaynLogo.svg'
     },
-    isFeatured: true,
+    isFeatured: false,
     locales: {
       tr: {
         slug: 'kumiko-akari-asanoha-masa-lambasi',
@@ -1402,6 +1402,11 @@ const rawProducts: Product[] = [
         description: 'İki gövdeli el yapımı masif ladin kütüphane. Üstte açık raflar, altta iki çekmece ve panjurlu kapaklı dolap. 200 cm en, 230 cm yükseklik, alt derinlik 50 cm, üst derinlik 35 cm. Arka panel kavak kontraplak. Yapım süresi yaklaşık 6 hafta. Fiyat 130.000 TL (kargo ve KDV hariç).',
         images: [
           {
+            url: '/images/products/Kutuphane/jizayn-kutuphane-klasik.webp',
+            alt: 'Jizayn el yapımı masif ahşap kütüphane - klasik salon görünümü, kitaplı raflar ve panjurlu dolap',
+            pinterestDescription: 'Jizayn el yapımı masif ahşap kütüphane klasik salon ortamında'
+          },
+          {
             url: '/images/products/Kutuphane/jizayn-kutuphane-atolye.webp',
             alt: 'Jizayn el yapımı masif ahşap kütüphane - atölyede ham görünüm',
             pinterestDescription: 'Jizayn masif ladin kütüphane atölyede üretim sonrası'
@@ -1574,6 +1579,11 @@ const rawProducts: Product[] = [
         name: 'Handmade Solid Wood Library Bookcase',
         description: 'Handmade two-bay solid spruce library. Open upper shelves, two drawers and louvered cupboard doors below. 200 cm wide, 230 cm high, lower depth 50 cm, upper depth 35 cm. Poplar plywood back. About 6 weeks to build. Price 130,000 TRY excluding shipping and VAT.',
         images: [
+          {
+            url: '/images/products/Kutuphane/jizayn-kutuphane-klasik.webp',
+            alt: 'Jizayn handmade solid wood library - classic living room view with books and louvered cupboard',
+            pinterestDescription: 'Jizayn handmade solid wood library in a classic living room'
+          },
           {
             url: '/images/products/Kutuphane/jizayn-kutuphane-atolye.webp',
             alt: 'Jizayn handmade solid wood library - workshop view',
