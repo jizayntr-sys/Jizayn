@@ -30,10 +30,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     ? 'el yapımı ahşap, ahşap dekorasyon, ahşap mobilya, el yapımı mobilya, doğal ahşap ürünler, dekoratif ahşap, ahşap kutu, ahşap duvar saati, ahşap masa, ahşap sandalye, Jizayn, handmade wood, wooden decoration'
     : 'handmade wood, wooden decoration, wooden furniture, handmade furniture, natural wood products, decorative wood, wooden box, wooden wall clock, wooden table, wooden chair, Jizayn, el yapımı ahşap';
 
-  // Enhanced description
+  // Meta description: arama motorlarının önerdiği ~150-160 karakter aralığında tutulur.
   const description = locale === 'tr'
-    ? `${t('subtitle')} El yapımı ahşap dekorasyon ve mobilya ürünleri. Doğal malzemelerden üretilmiş, özenle tasarlanmış ahşap ürünler. Jizayn ile evinize doğallık katın.`
-    : `${t('subtitle')} Handmade wooden decoration and furniture products. Carefully designed wooden products made from natural materials. Add naturalness to your home with Jizayn.`;
+    ? 'El yapımı ahşap mobilya, Kumiko masa lambası ve dekoratif ürünler. Doğal malzemeyle özenle tasarlanan Jizayn parçalarını evinize keşfedin.'
+    : "Handmade wooden furniture, Kumiko lamps and decor crafted from natural wood. Discover Jizayn's carefully designed, one-of-a-kind pieces for your home.";
 
   const languages: Record<string, string> = {
     'en': `${BASE_URL}/en`,
