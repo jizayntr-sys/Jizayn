@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     'x-default': `${BASE_URL}/en${pathnames['/about'].en}`,
   };
 
-  const heroImage = '/images/products/KumikoAkari/kumiko-ahsap-masa-lambasi-ayna-onunde-konsol-ustunde.webp';
+  const heroImage = '/JizaynAtolye-v2.webp';
 
   return {
     title: t('title'),
@@ -42,15 +42,26 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 const aboutImages = [
   { src: '/JizaynAtolye-v2.webp', altKey: 'image1Alt' as const },
-  { src: '/images/about/jizayn-kumiko-el-detay.webp', altKey: 'image2Alt' as const },
-  { src: '/images/products/KumikoAkari/kumiko-ahsap-masa-lambasi-salon-sehpa-ustunde.webp', altKey: 'image3Alt' as const },
-  { src: '/images/products/Kumiko/kumiko-ahsap-masa-lambasi-antre-konsol-ustunde.webp', altKey: 'image4Alt' as const },
+  { src: '/images/products/Berjer/jizayn-berjer-iskelet-montaj.webp', altKey: 'image2Alt' as const },
+  { src: '/images/products/Kanepe/jizayn-kanepe-on-gorunum.webp', altKey: 'image3Alt' as const },
+  { src: '/images/products/Berjer/jizayn-berjer-on-gorunum.webp', altKey: 'image4Alt' as const },
 ];
 
-const heroImage = '/images/products/KumikoAkari/kumiko-ahsap-masa-lambasi-ayna-onunde-konsol-ustunde.webp';
+const workshopGallery = [
+  '/images/products/Berjer/jizayn-berjer-atolye-1.webp',
+  '/images/products/Berjer/jizayn-berjer-atolye-2.webp',
+  '/images/products/Berjer/jizayn-berjer-atolye-3.webp',
+  '/images/products/Berjer/jizayn-berjer-atolye-4.webp',
+  '/images/products/Berjer/jizayn-berjer-iskelet-montaj.webp',
+  '/images/products/Kutuphane/jizayn-kutuphane-atolye.webp',
+  '/images/products/Kanepe/jizayn-kanepe-on-gorunum.webp',
+  '/images/products/Berjer/jizayn-berjer-on-gorunum.webp',
+];
+
+const heroImage = '/JizaynAtolye-v2.webp';
 const founderImage = '/images/about/jizayn-usta-calisirken.webp';
 const missionImage = '/images/about/jizayn-atolye-genis.webp';
-const ctaImage = '/images/products/KumikoAkari/kumiko-ahsap-masa-lambasi-komodin-ustunde-gece.webp';
+const ctaImage = '/images/products/Kutuphane/jizayn-kutuphane-atolye.webp';
 
 function AboutImage({ src, alt }: { src: string; alt: string }) {
   return (
@@ -71,6 +82,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'about' });
   const facts = t.raw('content.facts') as { label: string; value: string }[];
+  const galleryAlts = t.raw('content.galleryAlts') as string[];
 
   return (
     <div className="bg-stone-50">
@@ -126,7 +138,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
           </div>
         </div>
 
-        {/* Section 1: Jizayn'ın Hikayesi */}
+        {/* Section 1: Atölye */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-14 items-center mb-20 md:mb-24">
           <AboutImage src={aboutImages[0].src} alt={t(`content.${aboutImages[0].altKey}`)} />
           <div className="space-y-6">
@@ -137,7 +149,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
           </div>
         </div>
 
-        {/* Section 2: Tasarım Felsefesi */}
+        {/* Section 2: Nasıl üretiyor */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-14 items-center mb-20 md:mb-24">
           <div className="space-y-6 order-2 md:order-1">
             <div>
@@ -150,7 +162,31 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
           </div>
         </div>
 
-        {/* Section 3: Sürdürülebilirlik */}
+        {/* Workshop gallery */}
+        <div className="mb-20 md:mb-24">
+          <div className="text-center mb-10 md:mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold text-stone-900 mb-3">{t('content.galleryTitle')}</h2>
+            <p className="text-lg text-stone-600 max-w-2xl mx-auto">{t('content.gallerySubtitle')}</p>
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
+            {workshopGallery.map((src, i) => (
+              <div
+                key={src}
+                className="relative aspect-square overflow-hidden rounded-xl bg-stone-100 ring-1 ring-stone-200/70"
+              >
+                <Image
+                  src={src}
+                  alt={galleryAlts[i] ?? t('content.galleryTitle')}
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 50vw, 25vw"
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Section 3: Ürünler */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-14 items-center mb-20 md:mb-24">
           <AboutImage src={aboutImages[2].src} alt={t(`content.${aboutImages[2].altKey}`)} />
           <div className="space-y-6">
@@ -161,7 +197,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
           </div>
         </div>
 
-        {/* Section 4: Misyon & Vizyon */}
+        {/* Section 4: Misyon */}
         <div className="relative rounded-2xl overflow-hidden mb-20 md:mb-24 shadow-lg">
           <div className="absolute inset-0">
             <Image
@@ -179,7 +215,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
           </div>
         </div>
 
-        {/* Section 5: Değerlerimiz */}
+        {/* Section 5: Söz */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-14 items-center mb-20 md:mb-24">
           <div className="space-y-6 order-2 md:order-1">
             <div>

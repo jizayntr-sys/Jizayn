@@ -20,7 +20,7 @@ kayıt → DE/FR dil ekle → blog/içerik → backlink/Pinterest → pazaryeri 
 - [ ] Ürün `video` alanına gerçek YouTube/Vimeo linki ekle (bölüm otomatik görünür).
 - [ ] `organization-schema.ts`: placeholder adres/telefon/e-posta **kaldırıldı** (2026-11-09). Gerçek NAP netleşince yorumlu bloktan geri eklenecek.
 - [ ] Ürünlerde `reviews` boş → yıldız zengin sonucu yok. Gerçek yorum topla.
-- [ ] `/about` sayfasını gerçek görseller/metin/videolarla güçlendir (şu an emoji placeholder).
+- [x] `/about` sayfası: Özcan Kutlu (52, İstanbul) + atölye/kanepe/koltuk yapım galerisi (2026-12-04).
 - [ ] `public/images/products/Woody/` görselleri var ama veri yok — Woody ürünü `data/products.ts`'e eklenmeli (artık `intro/contentSections/packageContents/importantNotes` ile temiz eklenir).
 - [ ] (Opsiyonel) Ana sayfa/Hakkımızda'ya "Atölye / Yapım Videoları" bölümü.
 - [ ] (Opsiyonel) İçerik/SEO için blog.

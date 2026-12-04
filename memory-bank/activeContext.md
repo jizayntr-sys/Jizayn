@@ -3,6 +3,7 @@
 Son güncelleme: 2026-12-04
 
 ## Oturum 2026-12-04
+- **Hakkımızda güncellendi:** Kurucu **Özcan Kutlu**, 52, **İstanbul**. Sahte Mehmet Demir / İzmir metni kaldırıldı. Atölye + kanepe/berjer yapım galerisi eklendi; hero/CTA görselleri atölye ve mobilyaya çekildi. İletişim adresi: İstanbul, Türkiye.
 - **Lacivert torna berjer eklendi** (id: navy-bobbin-bergere, sortOrder 7): görseller `public/images/products/Berjer/jizayn-berjer-*.webp` (kaynak: `public/uploads/products/LacivertBerjer/`). TR slug `el-yapimi-lacivert-desenli-torna-ahsap-berjer`, EN `handmade-navy-pattern-bobbin-wooden-armchair`. Ölçü/fiyat kullanıcıdan gelmedi → ölçü siparişte, `priceRange` 0 (SHOW_PRICES zaten false). Tekli berjer + eşleşen salon takımı seçeneği metinde.
 - **Öne çıkanlar:** `kumiko-lamp` `isFeatured: false`; yeni berjer `isFeatured: true`. Öne çıkanlar: oak-coffee-table, solid-wood-library, floral-walnut-sofa, navy-bobbin-bergere.
 

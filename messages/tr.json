@@ -31,51 +31,63 @@
     "copyright": "© {year} Jizayn. Tüm hakları saklıdır."
   },
   "about": {
-    "title": "Hakkımızda - El Yapımı Ahşap Dekorasyon Atölyesi",
-    "subtitle": "Doğal masif ahşaptan, çivi ve tutkal kullanmadan el yapımı Kumiko aydınlatma ve dekorasyon. Geleneksel işçilik, çağdaş tasarım.",
+    "title": "Hakkımızda - İstanbul'da El Yapımı Ahşap Atölyesi",
+    "subtitle": "Özcan Kutlu — İstanbul atölyesinde el yapımı kanepe, berjer, sehpa, kütüphane ve ahşap dekorasyon.",
     "content": {
-      "founderName": "Mehmet Demir",
+      "founderName": "Özcan Kutlu",
       "founderRole": "Kurucu & Usta Marangoz",
-      "founderQuote": "Bir Kumiko parçasını tutkalsız, çivisiz birleştirdiğimde hâlâ ilk günkü heyecanı duyuyorum.",
-      "founderStory": "Merhaba, ben Mehmet. Jizayn’ı 2017’de İzmir’deki küçük atölyemde, tek bir tezgah ve bir avuç el aletiyle kurdum. Çocukluğumda dedemin marangoz tezgahında geçirdiğim saatler, bu işe olan sevgimin başlangıcı oldu. Yıllarca mobilya ustalığı yaptıktan sonra Japon Kumiko tekniğiyle tanıştım ve ahşabı çiviyle değil sabırla birleştirmenin peşine düştüm. Bugün her lambayı kendi ellerimle, tek tek ölçüp keserek üretiyorum. Sattığım her parçanın arkasında bir isim var: benim.",
+      "founderQuote": "Her parçayı kendi tezgâhımda, siparişe göre ve kendi ellerimle yapıyorum.",
+      "founderStory": "Merhaba, ben Özcan Kutlu. 52 yaşındayım; İstanbul'daki atölyemde el yapımı ahşap mobilya üretiyorum. Kanepe, berjer, sehpa, kütüphane ve dekoratif parçalar siparişe göre, tezgâhta adım adım çıkar. Seri üretim yok; sattığım her işin arkasında bir isim var: benim.",
       "facts": [
         {
-          "label": "Kuruluş",
-          "value": "2017"
+          "label": "Usta",
+          "value": "Özcan Kutlu"
         },
         {
           "label": "Atölye",
-          "value": "İzmir"
+          "value": "İstanbul"
         },
         {
-          "label": "Malzeme",
-          "value": "Masif ceviz & meşe"
+          "label": "Yaş",
+          "value": "52"
         },
         {
           "label": "Üretim",
           "value": "%100 el yapımı"
         }
       ],
-      "section1Title": "Hikayemiz: Bir Dede Tezgahından Doğdu",
-      "p1": "Jizayn, 2017’de İzmir’de küçük bir atölyede, tek bir tezgah ve çok sayıda el aletiyle başladı. İlham kaynağımız geleneksel Japon Kumiko tekniği: ahşabı tutkal ve çivi kullanmadan, yalnızca hassas geçmelerle birleştirme sanatı. Her parçayı ceviz ve meşe gibi masif ahşaptan, kendi elimizle ölçüp keserek üretiyoruz. Seri üretim yapmıyoruz; bir lamba, sabırla ve birkaç günde tamamlanıyor.",
-      "section2Title": "Nasıl Üretiyoruz",
-      "p2": "Her iş, ahşabın seçimiyle başlar. Doğal kurutulmuş masif ceviz ve meşeyi tek tek inceleyip damarına göre ayırıyoruz. Ardından yüzlerce küçük çıtayı milimetrik açılarla kesip Kumiko geçmeleriyle birleştiriyoruz — tek bir çivi ya da tutkal damlası olmadan. Yüzeyde ağır kimyasallar yerine doğal yağ ve vernik kullanıyoruz; böylece ahşap nefes almaya devam ediyor. Her ürün atölyeden çıkmadan önce ışığa tutulup tek tek kontrol ediliyor.",
-      "section3Title": "Doğal ve Sürdürülebilir",
-      "p3": "Çalıştığımız her ahşap parçasının kendine özgü bir deseni var; bu yüzden hiçbir ürün bir diğerinin tam aynısı değil. Masif ahşabı sorumlu kaynaklardan tedarik ediyor, kesim artıklarını küçük parçalar ve denemeler için değerlendirerek israfı azaltıyoruz. Doğru bakıldığında ahşap yıllar içinde eskimez; patina tutar ve güzelleşir.",
-      "section4Title": "Neye İnanıyoruz",
-      "p4": "Bir ürünün değeri, arkasındaki emeğin dürüstlüğüyle ölçülür. Biz ne kullandığımızı, nasıl ürettiğimizi ve bir işin ne kadar sürdüğünü açıkça söylüyoruz. Amacımız büyük bir fabrika olmak değil; her müşterinin adını ve siparişini hatırlayan, güvenilir bir atölye olarak kalmak.",
-      "section5Title": "Sözümüz",
-      "p5": "Siparişin hazır olduğunda fotoğrafını seninle paylaşıyoruz. Özenle paketleyip güvenli kargoyla gönderiyoruz. Bir sorun olursa — kargoda hasar ya da beklediğinden farklı bir detay — bize yazman yeterli; birlikte çözüyoruz. Her lambanın arkasında gerçek bir isim ve ulaşabileceğin gerçek bir numara var.",
+      "section1Title": "İstanbul'daki Atölyem",
+      "p1": "Jizayn, İstanbul'da tek kişilik bir ahşap atölyesidir. Burada kanepe ve berjer iskeletleri torna ve el işçiliğiyle kurulur; sehpa, kütüphane ve diğer mobilyalar ölçüye göre kesilir, birleştirilir ve bitirilir. Amacım büyük bir fabrika olmak değil; siparişi hatırlayan, işin her adımını kendi yapan bir atölye olarak kalmak.",
+      "section2Title": "Nasıl Üretiyorum",
+      "p2": "İş ahşabın seçimiyle başlar. İskelet torna, kesim ve montajla kurulur; kumaş ve detaylar siparişe göre seçilir. Kanepe ve koltuklarda ahşap iskelet atölyede görünür — mengeneler, torna parçaları, tozlu tezgâh. Bitmiş ürün de aynı yerden çıkar. Ölçü, ağaç türü ve kumaş müşteriyle netleştirilir; süre modele ve adete göre değişir.",
+      "section3Title": "Kanepe, Koltuk ve Daha Fazlası",
+      "p3": "Atölyede klasik torna berjerler, çiçek desenli kanepeler, masif sehpalar ve kütüphaneler üretiyorum. İstersen tek parça, istersen eşleşen salon takımı. Her iş kendi damarı ve tonuyla gelir; iki ürün birbirinin kopyası olmaz. Kumiko aydınlatma gibi dekoratif parçalar da aynı el işçiliğiyle yapılır.",
+      "section4Title": "Neye İnanıyorum",
+      "p4": "Bir ürünün değeri, arkasındaki emeğin dürüstlüğüyle ölçülür. Ne kullandığımı, nasıl ürettiğimi ve bir işin ne kadar sürebileceğini açıkça söylüyorum. Güven, abartılı vaatten değil; tezgâhta gördüğün gerçek işten gelir.",
+      "section5Title": "Sözüm",
+      "p5": "Sipariş hazır olduğunda fotoğrafını seninle paylaşırım. Özenle paketleyip güvenli kargoyla gönderirim. Bir sorun olursa — kargoda hasar ya da beklediğinden farklı bir detay — yazman yeterli; birlikte çözeriz. Her parçanın arkasında gerçek bir isim var: Özcan Kutlu, İstanbul.",
       "section6Title": "Neden Jizayn?",
-      "p6": "Çünkü aldığın şey sadece bir lamba değil; birinin günlerce uğraşıp elleriyle ürettiği, tek ve özgün bir parça. Kişiye özel ölçü ve tasarım yapabiliyoruz. Soruların için her zaman ulaşabileceğin gerçek bir insan var. Ve yıllar sonra bile o parçayı kimin yaptığını biliyorsun.",
-      "image1Alt": "Jizayn atölyesinde usta Kumiko lamba panelini birleştiriyor",
-      "image2Alt": "Kumiko geçme parçalarını tutkalsız birleştiren usta elleri - yakın çekim",
-      "image3Alt": "Kumiko Akari masa lambası - salon sehpası üzerinde doğal ışık",
-      "image4Alt": "Kumiko masa lambası - antre konsol üzerinde dekoratif aydınlatma",
-      "imageHeroAlt": "Kumiko Akari masa lambası - ayna önünde altın saat ışığı",
-      "imageFounderAlt": "Jizayn kurucusu ve usta marangoz atölyede Kumiko lamba üretirken",
-      "imageWorkshopWideAlt": "Jizayn ahşap atölyesi - el aletleri, masif kereste ve yarı bitmiş Kumiko paneli",
-      "imageCtaAlt": "Kumiko Akari gece lambası - komodin üzerinde sıcak ışık"
+      "p6": "Çünkü aldığın şey fabrika rafından değil; İstanbul'daki bir atölyede, bir ustanın günlerce uğraşıp ürettiği bir parçadır. Ölçü ve malzeme siparişe göre ayarlanır. Soruların için ulaşabileceğin gerçek bir insan vardır. Yıllar sonra bile o işi kimin yaptığını bilirsin.",
+      "galleryTitle": "Atölyeden",
+      "gallerySubtitle": "Kanepe ve koltuk yapımı, iskelet montajı ve İstanbul atölyesinden kareler.",
+      "image1Alt": "Jizayn İstanbul atölyesi - tezgâh ve ahşap üretim alanı",
+      "image2Alt": "Torna ahşap berjer iskeleti montaj aşaması - mengene ile tutturma",
+      "image3Alt": "El yapımı çiçek desenli ceviz detaylı kanepe - atölye ürünü",
+      "image4Alt": "Lacivert desenli torna ahşap berjer - ön görünüm",
+      "imageHeroAlt": "Jizayn ahşap atölyesi - İstanbul'da el yapımı mobilya üretimi",
+      "imageFounderAlt": "Özcan Kutlu - Jizayn kurucusu ve usta marangoz atölyede çalışırken",
+      "imageWorkshopWideAlt": "Jizayn ahşap atölyesi geniş görünüm - kereste, tezgâh ve üretim",
+      "imageCtaAlt": "Atölyede üretilmiş masif ahşap kütüphane - yapım aşaması",
+      "galleryAlts": [
+        "Ahşap atölyesinde sandalye ve berjer yapımı",
+        "Torna parçalar ve ahşap sandalye yapım atölyesi",
+        "Berjer iskeleti üretim aşaması",
+        "Atölyede berjer yapım aşaması",
+        "Torna ahşap berjer iskeleti montajı",
+        "Masif ahşap kütüphane atölyede yapım aşamasında",
+        "Çiçek desenli el yapımı ahşap kanepe",
+        "Lacivert desenli torna ahşap berjer"
+      ]
     }
   },
   "contact": {
@@ -94,7 +106,7 @@
     "info": {
       "title": "İletişim Bilgileri",
       "addressLabel": "Adres",
-      "address": "Atölye Adresi, Istanbul, Türkiye",
+      "address": "İstanbul, Türkiye",
       "emailLabel": "E-posta",
       "email": "info@jizayn.com",
       "phoneLabel": "Telefon",

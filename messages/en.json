@@ -31,51 +31,63 @@
     "copyright": "© {year} Jizayn. All rights reserved."
   },
   "about": {
-    "title": "About - Handmade Wooden Decoration Workshop",
-    "subtitle": "Handmade Kumiko lighting and decor crafted from solid natural wood, without nails or glue. Traditional craftsmanship, contemporary design.",
+    "title": "About - Handmade Wood Workshop in Istanbul",
+    "subtitle": "Özcan Kutlu — handmade sofas, armchairs, tables, bookcases and wooden decor from his Istanbul workshop.",
     "content": {
-      "founderName": "Mehmet Demir",
+      "founderName": "Özcan Kutlu",
       "founderRole": "Founder & Master Woodworker",
-      "founderQuote": "Every time I join a Kumiko piece without a single nail or drop of glue, I still feel the same excitement as day one.",
-      "founderStory": "Hi, I’m Mehmet. I started Jizayn in 2017 in a small workshop in İzmir, with a single bench and a handful of hand tools. The hours I spent at my grandfather’s carpentry bench as a child were the beginning of my love for this craft. After years as a furniture maker, I discovered the Japanese Kumiko technique and became obsessed with joining wood through patience rather than nails. Today I make every lamp with my own hands, measuring and cutting each piece one by one. Behind every piece I sell there is a name: mine.",
+      "founderQuote": "I build every piece to order, at my own bench, with my own hands.",
+      "founderStory": "Hello, I’m Özcan Kutlu. I’m 52 and I make handmade wooden furniture in my workshop in Istanbul. Sofas, bergere armchairs, coffee tables, bookcases and decorative pieces are built to order, step by step on the bench. No mass production; behind every piece I sell there is a name: mine.",
       "facts": [
         {
-          "label": "Founded",
-          "value": "2017"
+          "label": "Maker",
+          "value": "Özcan Kutlu"
         },
         {
           "label": "Workshop",
-          "value": "İzmir"
+          "value": "Istanbul"
         },
         {
-          "label": "Material",
-          "value": "Solid walnut & oak"
+          "label": "Age",
+          "value": "52"
         },
         {
           "label": "Production",
           "value": "100% handmade"
         }
       ],
-      "section1Title": "Our Story: Born at a Grandfather’s Bench",
-      "p1": "Jizayn began in 2017 in a small İzmir workshop, with a single bench and plenty of hand tools. Our inspiration is the traditional Japanese Kumiko technique: the art of joining wood using only precise interlocking joints, no glue and no nails. We make every piece from solid wood such as walnut and oak, measuring and cutting it by hand. We don’t mass-produce; a single lamp is completed patiently over several days.",
-      "section2Title": "How We Make It",
-      "p2": "Every piece starts with choosing the wood. We inspect naturally dried solid walnut and oak one board at a time and sort it by grain. Then we cut hundreds of small slats at precise angles and join them with Kumiko joinery — without a single nail or drop of glue. For the surface we use natural oils and varnish instead of harsh chemicals, so the wood keeps breathing. Before anything leaves the workshop, we hold it up to the light and check it piece by piece.",
-      "section3Title": "Natural and Sustainable",
-      "p3": "Every piece of wood we work with has its own unique grain, so no two products are exactly alike. We source solid wood from responsible suppliers and reduce waste by using offcuts for small parts and prototypes. Cared for properly, wood doesn’t wear out over the years; it gains patina and grows more beautiful.",
-      "section4Title": "What We Believe",
-      "p4": "The value of a product is measured by the honesty of the work behind it. We tell you openly what we use, how we make it, and how long a piece takes. Our goal isn’t to become a big factory; it’s to stay a trustworthy workshop that remembers every customer’s name and order.",
-      "section5Title": "Our Promise",
-      "p5": "When your order is ready, we share a photo with you. We pack it carefully and ship it securely. If anything goes wrong — damage in transit or a detail that isn’t what you expected — just write to us and we’ll solve it together. Behind every lamp there is a real name and a real number you can reach.",
+      "section1Title": "My Workshop in Istanbul",
+      "p1": "Jizayn is a one-person wood workshop in Istanbul. Here, sofa and armchair frames are built with turning and handwork; tables, bookcases and other furniture are cut, joined and finished to measure. The goal isn’t a factory — it’s to stay a workshop that remembers the order and does every step itself.",
+      "section2Title": "How I Make It",
+      "p2": "Every job starts with choosing the wood. Frames are turned, cut and assembled; fabric and details are chosen with the order. On sofas and chairs the wooden frame is visible in the shop — clamps, turned parts, a dusty bench. The finished piece leaves from the same place. Size, wood and fabric are confirmed with the customer; lead time depends on the model and quantity.",
+      "section3Title": "Sofas, Chairs and More",
+      "p3": "In the workshop I build classic bobbin bergere chairs, floral sofas, solid coffee tables and bookcases. Order a single piece or a matching living-room set. Every job keeps its own grain and tone; no two pieces are copies. Decorative work such as Kumiko lighting is made with the same hand craft.",
+      "section4Title": "What I Believe",
+      "p4": "The value of a product is measured by the honesty of the work behind it. I say openly what I use, how I make it, and how long a piece can take. Trust comes from real work on the bench, not from big claims.",
+      "section5Title": "My Promise",
+      "p5": "When your order is ready, I share a photo with you. I pack it carefully and ship it securely. If anything goes wrong — damage in transit or a detail that isn’t what you expected — write to me and we’ll solve it together. Behind every piece there is a real name: Özcan Kutlu, Istanbul.",
       "section6Title": "Why Jizayn?",
-      "p6": "Because what you get isn’t just a lamp; it’s a single, original piece someone spent days making by hand. We can work to custom sizes and designs. There’s always a real person you can reach with your questions. And years later, you’ll still know exactly who made it.",
-      "image1Alt": "Master assembling a Kumiko lamp panel at the Jizayn workshop",
-      "image2Alt": "Craftsman hands joining Kumiko pieces without glue - close up",
-      "image3Alt": "Kumiko Akari table lamp on living room coffee table in natural light",
-      "image4Alt": "Kumiko table lamp on entryway console - decorative lighting",
-      "imageHeroAlt": "Kumiko Akari table lamp in golden hour light before mirror",
-      "imageFounderAlt": "Jizayn founder and master woodworker making a Kumiko lamp in the workshop",
-      "imageWorkshopWideAlt": "Jizayn wood workshop - hand tools, solid timber and a half finished Kumiko panel",
-      "imageCtaAlt": "Kumiko Akari night lamp on nightstand with warm glow"
+      "p6": "Because what you get isn’t from a factory shelf; it’s a piece made over days in an Istanbul workshop by one maker. Size and materials are set to the order. There’s a real person you can reach with questions. Years later, you’ll still know who made it.",
+      "galleryTitle": "From the Workshop",
+      "gallerySubtitle": "Sofa and armchair builds, frame assembly, and frames from the Istanbul workshop.",
+      "image1Alt": "Jizayn Istanbul workshop - bench and wood production area",
+      "image2Alt": "Bobbin wooden armchair frame assembly with clamps",
+      "image3Alt": "Handmade floral print walnut-detail sofa from the workshop",
+      "image4Alt": "Navy pattern bobbin wooden armchair - front view",
+      "imageHeroAlt": "Jizayn wood workshop - handmade furniture production in Istanbul",
+      "imageFounderAlt": "Özcan Kutlu - Jizayn founder and master woodworker in the workshop",
+      "imageWorkshopWideAlt": "Jizayn wood workshop wide view - timber, bench and production",
+      "imageCtaAlt": "Solid wood library bookcase under construction in the workshop",
+      "galleryAlts": [
+        "Making a wooden chair and bergere in the workshop",
+        "Turned parts and wooden chair workshop",
+        "Armchair frame production stage",
+        "Bergere build stage in the workshop",
+        "Bobbin wooden armchair frame assembly",
+        "Solid wood library under construction in the workshop",
+        "Handmade floral print wooden sofa",
+        "Navy pattern bobbin wooden armchair"
+      ]
     }
   },
   "contact": {
@@ -94,7 +106,7 @@
     "info": {
       "title": "Contact Information",
       "addressLabel": "Address",
-      "address": "Workshop Address, Istanbul, Turkey",
+      "address": "Istanbul, Turkey",
       "emailLabel": "Email",
       "email": "info@jizayn.com",
       "phoneLabel": "Phone",
