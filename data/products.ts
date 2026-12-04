@@ -31,7 +31,7 @@ const rawProducts: Product[] = [
       url: 'https://www.jizayn.com',
       logo: 'https://www.jizayn.com/JizaynLogo.svg'
     },
-    isFeatured: true,
+    isFeatured: false,
     locales: {
       tr: {
         slug: 'kumiko-ahsap-masa-lambasi',
@@ -2070,6 +2070,436 @@ const rawProducts: Product[] = [
           {
             question: 'What is the price?',
             answer: 'Ask us for the current price. It depends on the wood and size.'
+          }
+        ],
+        reviews: []
+      }
+    }
+  },
+  {
+    id: 'navy-bobbin-bergere',
+    category: 'furniture',
+    tags: ['armchair', 'bergere', 'bobbin', 'turned-wood', 'navy', 'handmade', 'living-room'],
+    createdAt: '2026-12-04T13:00:00.000Z',
+    updatedAt: '2026-12-04T13:00:00.000Z',
+    brand: {
+      name: 'Jizayn',
+      url: 'https://www.jizayn.com',
+      logo: 'https://www.jizayn.com/JizaynLogo.svg'
+    },
+    isFeatured: true,
+    sortOrder: 7,
+    locales: {
+      tr: {
+        slug: 'el-yapimi-lacivert-desenli-torna-ahsap-berjer',
+        name: 'El Yapımı Lacivert Desenli Torna Ahşap Berjer',
+        description: 'El yapımı torna (boncuk) işçilikli ahşap berjer. Koyu ahşap iskelet, krem zemin üzerinde lacivert geometrik desenli kumaş ve lacivert ikat bel yastığı. Tekli berjer veya eşleşen salon takımı siparişe göre üretilir.',
+        images: [
+          {
+            url: '/images/products/Berjer/jizayn-berjer-on-gorunum.webp',
+            alt: 'Jizayn lacivert desenli torna ahşap berjer - ön görünüm',
+            pinterestDescription: 'Jizayn el yapımı lacivert desenli torna ahşap berjer ön görünüm'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-yan-profil.webp',
+            alt: 'Jizayn lacivert desenli torna ahşap berjer - yan profil',
+            pinterestDescription: 'Jizayn torna ahşap berjer yan profil lacivert krem kumaş'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-arka.webp',
+            alt: 'Jizayn lacivert desenli torna ahşap berjer - arka görünüm, oyma ahşap işçilik',
+            pinterestDescription: 'Jizayn berjer arka görünüm boncuk torna işçiliği'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-sicak-isik-1.webp',
+            alt: 'Jizayn lacivert-krem ahşap koltuk - sıcak ışıkta',
+            pinterestDescription: 'Jizayn lacivert krem ahşap berjer sıcak ışıkta'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-sicak-isik-2.webp',
+            alt: 'Jizayn lacivert dokulu ahşap koltuk - sıcak ışıkta yakın görünüm',
+            pinterestDescription: 'Jizayn lacivert dokulu ahşap koltuk sıcak ışık'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-salon-set.webp',
+            alt: 'Jizayn torna ahşap berjer ve eşleşen salon takımı - dört koltuklu Türk salonu',
+            pinterestDescription: 'Jizayn el yapımı torna ahşap salon takımı İstanbul tablolu salon'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-salon-istanbul-1.webp',
+            alt: 'Jizayn klasik oturma odası - İstanbul tablosu altında lacivert berjer takımı',
+            pinterestDescription: 'Jizayn klasik ahşap berjer takımı İstanbul tablolu oturma odası'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-salon-istanbul-2.webp',
+            alt: 'Jizayn klasik salon görünümü - İstanbul tablosu ve torna ahşap koltuklar',
+            pinterestDescription: 'Jizayn torna ahşap koltuklar klasik İstanbul tablolu salon'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-salon-yuksek-aci.webp',
+            alt: 'Jizayn İstanbul tablolu salon - yüksek açıdan torna ahşap oturma grubu',
+            pinterestDescription: 'Jizayn ahşap salon takımı yüksek açı İstanbul tablosu'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-salon-pencere.webp',
+            alt: 'Jizayn pencereden görünen İstanbul tablolu salon - torna ahşap berjerler',
+            pinterestDescription: 'Jizayn pencere ışığında İstanbul tablolu ahşap salon'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-atolye-1.webp',
+            alt: 'Jizayn atölyesinde ahşap sandalye / berjer yapımı',
+            pinterestDescription: 'Jizayn atölyesinde el yapımı ahşap berjer üretimi'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-atolye-2.webp',
+            alt: 'Jizayn ahşap sandalye yapım atölyesi - torna parçalar',
+            pinterestDescription: 'Jizayn ahşap berjer yapım atölyesi torna işçiliği'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-atolye-3.webp',
+            alt: 'Jizayn ahşap sandalye yapım atölyesi - üretim aşaması',
+            pinterestDescription: 'Jizayn atölyede ahşap koltuk iskeleti üretimi'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-atolye-4.webp',
+            alt: 'Jizayn atölyesinde berjer yapım aşaması',
+            pinterestDescription: 'Jizayn ahşap berjer yapım aşaması atölye'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-iskelet-montaj.webp',
+            alt: 'Jizayn torna ahşap berjer iskeleti montaj aşaması - mengene ile tutturma',
+            pinterestDescription: 'Jizayn el yapımı torna ahşap berjer iskelet montajı'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-iskelet-2.webp',
+            alt: 'Jizayn torna ahşap berjer iskeleti - atölye görünümü',
+            pinterestDescription: 'Jizayn torna ahşap berjer iskeleti atölyede'
+          }
+        ],
+        video: undefined,
+        intro: 'El Yapımı Lacivert Desenli Torna Ahşap Berjer, atölyede el işçiliğiyle üretilen klasik bir oturma parçasıdır. Koyu ahşap iskelette boncuk (torna) detaylar ayak, kol ve sırt dikmelerinde tekrar eder. Oturak ve sırt, krem zemin üzerinde lacivert geometrik desenli kumaşla kaplanır; üzerine lacivert-beyaz ikat bel yastığı gelir. Tekli berjer olarak veya eşleşen kanepe ve berjerlerden oluşan salon takımı olarak sipariş edilebilir.',
+        contentSections: [
+          {
+            title: 'Tasarım',
+            body: 'Yüksek sırtlı berjer formu; dikey torna milleri, boncuklu kolçaklar ve torna ayaklar. Kumaş krem zeminli, küçük lacivert geometrik desenlidir. Bel yastığı lacivert-beyaz ikat / geometrik desendedir.',
+          },
+          {
+            title: 'Malzeme ve Üretim',
+            items: [
+              'İskelet: masif ahşap, torna (boncuk) işçiliği',
+              'Ağaç türü ve ahşap tonu: siparişe göre',
+              'Kumaş: krem zemin, lacivert geometrik desen',
+              'Bel yastığı: lacivert-beyaz ikat desenli',
+              'Atölyede el işçiliği',
+              'Tekli berjer veya eşleşen salon takımı',
+            ],
+          },
+          {
+            title: 'Ölçüler',
+            items: [
+              'Ölçüler sipariş sırasında alanınıza göre netleştirilir.',
+              'Tekli berjer veya kanepe + berjer takımı olarak üretilebilir.',
+            ],
+          },
+          {
+            title: 'Kullanım',
+            items: [
+              'Salon: tekli vurgu koltuğu veya tam oturma grubu',
+              'Oturma odası / misafir salonu',
+              'Okuma köşesi',
+            ],
+          },
+          {
+            title: 'Jizayn Farkı',
+            items: [
+              'Atölyede siparişe göre üretilir',
+              'Ahşap türü, ton ve kumaş seçilebilir',
+              'Seri üretim kalıbı değil, yerli el emeği',
+              'Türk malı',
+            ],
+          },
+          {
+            title: 'Kullanım ve Bakım',
+            items: [
+              'Kumaş: kuru fırça veya elektrikli süpürge (düşük emiş). Islak bezle ovmayın.',
+              'Ahşap: kuru veya hafif nemli yumuşak bez. Kimyasal kullanmayın.',
+              'Konum: direkt güneş, kalorifer yanı ve nemden uzak tutun.',
+            ],
+          },
+        ],
+        packageContents: [
+          { text: '1 adet el yapımı torna ahşap berjer (veya sipariş edilen salon takımı)' },
+          { text: 'Lacivert ikat bel yastığı' },
+          { text: 'Sehpa, halı ve dekor ürünleri dahil değildir', included: false },
+        ],
+        importantNotes: [
+          { title: 'Fiyat:', text: 'Fiyat için bize sorun. Tekli berjer veya salon takımına göre değişir.' },
+          { title: 'Yapım süresi:', text: 'Sipariş sonrası süre, adet ve modele göre atölyede bildirilir.' },
+          { title: 'Malzeme:', text: 'Masif ahşap torna iskelet; ağaç türü ve kumaş siparişe göre seçilir.' },
+          { title: 'Ölçü:', text: 'Ölçüler sipariş sırasında netleştirilir.' },
+          { title: 'Görseller:', text: 'Görseller tasarımı gösterir. Ahşap tonu, kumaş deseni ve renk tonu siparişe göre farklılık gösterebilir. Salon görselleri eşleşen takım seçeneğini gösterir.' },
+          { title: 'El yapımı:', text: 'Damar ve ton farkı normaldir.' },
+        ],
+        careGuide: {
+          name: 'Ahşap İskeletli Kumaş Berjer Bakımı',
+          description: 'Torna ahşap iskelet ve kumaş yüzey için temel bakım.',
+          steps: [
+            { name: 'Kumaş temizliği', text: 'Düzenli olarak kuru fırça veya düşük emişli süpürgeyle tozu alın. Leke olursa hemen kuru bezle bastırın, ovmayın.' },
+            { name: 'Ahşap bakımı', text: 'Ayak, kol ve torna detayları kuru veya hafif nemli yumuşak bezle silin. Aşındırıcı ve kimyasal kullanmayın.' },
+            { name: 'Konum', text: 'Direkt güneşten ve kalorifer yanından uzak tutun; kumaş solabilir, ahşap çatlayabilir.' },
+          ],
+        },
+        dimensions: 'Sipariş sırasında netleştirilir',
+        materials: 'Masif ahşap torna (boncuk) iskelet, krem-lacivert geometrik desenli kumaş, lacivert ikat bel yastığı',
+        specifications: [
+          'Torna (boncuk) ahşap berjer',
+          'Lacivert geometrik desenli kumaş + ikat yastık',
+          'Tekli veya salon takımı seçeneği',
+          'Atölyede el işçiliği',
+        ],
+        sku: 'JIZAYN-BERJER-001',
+        gtin: undefined,
+        availability: 'InStock',
+        priceRange: {
+          min: 0,
+          max: 0,
+          currency: 'TRY'
+        },
+        shopierUrl: 'https://www.shopier.com/jizayn',
+        amazonUrl: undefined,
+        amazonOffer: undefined,
+        etsyUrl: undefined,
+        etsyOffer: undefined,
+        metaTitle: 'El Yapımı Lacivert Desenli Torna Ahşap Berjer | Jizayn',
+        metaDescription: 'El yapımı torna ahşap berjer. Lacivert geometrik desenli kumaş, ikat yastık. Tekli veya salon takımı. Fiyat sorun.',
+        metaKeywords: ['ahşap berjer', 'el yapımı berjer', 'torna ahşap koltuk', 'lacivert berjer', 'salon takımı', 'Jizayn'],
+        faq: [
+          {
+            question: 'Tekli mi, takım mı geliyor?',
+            answer: 'Ürün tekli berjer olarak sipariş edilebilir. Görsellerdeki gibi eşleşen kanepe ve berjerlerden oluşan salon takımı da siparişe göre üretilir.'
+          },
+          {
+            question: 'Hangi ağaçtan yapılıyor?',
+            answer: 'Masif ahşap torna iskelet kullanılır. Ağaç türü ve ton sipariş sırasında seçilir.'
+          },
+          {
+            question: 'Kumaş nasıl?',
+            answer: 'Krem zemin üzerinde lacivert geometrik desenli kumaş; bel yastığı lacivert-beyaz ikat desendedir. Kumaş siparişe göre değiştirilebilir.'
+          },
+          {
+            question: 'Ölçüleri nedir?',
+            answer: 'Ölçüler sipariş sırasında alanınıza göre netleştirilir.'
+          },
+          {
+            question: 'Fiyat nedir?',
+            answer: 'Güncel fiyat için bize sorun. Tekli berjer veya salon takımına, ağaç ve kumaşa göre değişir.'
+          }
+        ],
+        reviews: []
+      },
+      en: {
+        slug: 'handmade-navy-pattern-bobbin-wooden-armchair',
+        name: 'Handmade Navy Pattern Bobbin Wooden Armchair',
+        description: 'Handmade bobbin-turned wooden armchair (bergere). Dark wood frame, cream fabric with navy geometric pattern and a navy ikat lumbar pillow. Order as a single armchair or a matching living-room set.',
+        images: [
+          {
+            url: '/images/products/Berjer/jizayn-berjer-on-gorunum.webp',
+            alt: 'Jizayn navy pattern bobbin wooden armchair - front view',
+            pinterestDescription: 'Jizayn handmade navy pattern bobbin wooden armchair front view'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-yan-profil.webp',
+            alt: 'Jizayn navy pattern bobbin wooden armchair - side profile',
+            pinterestDescription: 'Jizayn bobbin wooden armchair side profile navy cream fabric'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-arka.webp',
+            alt: 'Jizayn navy pattern bobbin wooden armchair - rear view, carved wood detail',
+            pinterestDescription: 'Jizayn armchair rear view bobbin turned woodwork'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-sicak-isik-1.webp',
+            alt: 'Jizayn navy-cream wooden armchair - warm light',
+            pinterestDescription: 'Jizayn navy cream wooden armchair in warm light'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-sicak-isik-2.webp',
+            alt: 'Jizayn navy textured wooden armchair - warm light close view',
+            pinterestDescription: 'Jizayn navy textured wooden armchair warm light'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-salon-set.webp',
+            alt: 'Jizayn bobbin wooden armchair and matching living-room set',
+            pinterestDescription: 'Jizayn handmade bobbin wood living-room set'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-salon-istanbul-1.webp',
+            alt: 'Jizayn classic living room - navy armchair set under Istanbul painting',
+            pinterestDescription: 'Jizayn classic wooden armchair set with Istanbul painting'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-salon-istanbul-2.webp',
+            alt: 'Jizayn classic salon view - Istanbul painting and bobbin wooden chairs',
+            pinterestDescription: 'Jizayn bobbin wooden chairs classic Istanbul salon'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-salon-yuksek-aci.webp',
+            alt: 'Jizayn living room with Istanbul painting - high angle bobbin seating set',
+            pinterestDescription: 'Jizayn wooden living-room set high angle Istanbul painting'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-salon-pencere.webp',
+            alt: 'Jizayn window view of Istanbul painting salon - bobbin wooden armchairs',
+            pinterestDescription: 'Jizayn window-lit wooden salon with Istanbul painting'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-atolye-1.webp',
+            alt: 'Jizayn workshop - making a wooden chair / armchair',
+            pinterestDescription: 'Jizayn workshop handmade wooden armchair production'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-atolye-2.webp',
+            alt: 'Jizayn wooden chair workshop - turned parts',
+            pinterestDescription: 'Jizayn wooden armchair workshop bobbin turning'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-atolye-3.webp',
+            alt: 'Jizayn wooden chair workshop - production stage',
+            pinterestDescription: 'Jizayn workshop wooden armchair frame production'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-atolye-4.webp',
+            alt: 'Jizayn workshop - armchair build stage',
+            pinterestDescription: 'Jizayn wooden armchair build stage in workshop'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-iskelet-montaj.webp',
+            alt: 'Jizayn bobbin wooden armchair frame assembly with clamps',
+            pinterestDescription: 'Jizayn handmade bobbin wooden armchair frame assembly'
+          },
+          {
+            url: '/images/products/Berjer/jizayn-berjer-iskelet-2.webp',
+            alt: 'Jizayn bobbin wooden armchair frame - workshop view',
+            pinterestDescription: 'Jizayn bobbin wooden armchair frame in the workshop'
+          }
+        ],
+        video: undefined,
+        intro: 'The Handmade Navy Pattern Bobbin Wooden Armchair is a classic seating piece built by hand in the workshop. The dark wood frame repeats bobbin turnings on the legs, arms and back spindles. Seat and back are upholstered in cream fabric with a small navy geometric pattern, finished with a navy-and-white ikat lumbar pillow. Order as a single armchair or as a matching sofa-and-armchair living-room set.',
+        contentSections: [
+          {
+            title: 'Design',
+            body: 'A high-back bergere form with vertical bobbin spindles, beaded arms and turned legs. The fabric is cream with a small navy geometric pattern. The lumbar pillow is a navy-and-white ikat / geometric design.',
+          },
+          {
+            title: 'Material and Build',
+            items: [
+              'Frame: solid wood, bobbin (spool) turning',
+              'Wood species and tone: chosen at order',
+              'Fabric: cream ground, navy geometric pattern',
+              'Lumbar pillow: navy-and-white ikat pattern',
+              'Handmade in the workshop',
+              'Single armchair or matching living-room set',
+            ],
+          },
+          {
+            title: 'Dimensions',
+            items: [
+              'Final size is confirmed at order to suit your space.',
+              'Available as a single armchair or sofa + armchair set.',
+            ],
+          },
+          {
+            title: 'Use',
+            items: [
+              'Living room: accent chair or full seating group',
+              'Sitting room / guest salon',
+              'Reading corner',
+            ],
+          },
+          {
+            title: 'The Jizayn Difference',
+            items: [
+              'Built to order in the workshop',
+              'Wood type, tone and fabric can be chosen',
+              'Domestic handwork, not a factory mould',
+              'Made in Turkey',
+            ],
+          },
+          {
+            title: 'Use and Care',
+            items: [
+              'Fabric: dry brush or low-suction vacuum. Do not rub with a wet cloth.',
+              'Wood: dry or slightly damp soft cloth. No chemicals.',
+              'Placement: keep out of direct sun, radiators and damp.',
+            ],
+          },
+        ],
+        packageContents: [
+          { text: '1 handmade bobbin wooden armchair (or the living-room set ordered)' },
+          { text: 'Navy ikat lumbar pillow' },
+          { text: 'Side table, rug and decor not included', included: false },
+        ],
+        importantNotes: [
+          { title: 'Price:', text: 'Ask us for the price. It depends on a single armchair or a full set.' },
+          { title: 'Build time:', text: 'Lead time after order is confirmed in the workshop for quantity and model.' },
+          { title: 'Material:', text: 'Solid wood bobbin frame; wood species and fabric are chosen at order.' },
+          { title: 'Size:', text: 'Dimensions are confirmed at order.' },
+          { title: 'Images:', text: 'Images show the design. Wood tone, fabric pattern and color may vary with the order. Salon images show the matching set option.' },
+          { title: 'Handmade:', text: 'Grain and tone variation is normal.' },
+        ],
+        careGuide: {
+          name: 'Wood-Frame Fabric Armchair Care',
+          description: 'Basic care for the bobbin wood frame and fabric surface.',
+          steps: [
+            { name: 'Fabric cleaning', text: 'Dust regularly with a dry brush or low-suction vacuum. Blot spills at once with a dry cloth; do not rub.' },
+            { name: 'Wood care', text: 'Wipe legs, arms and turned details with a dry or slightly damp soft cloth. No abrasives or chemicals.' },
+            { name: 'Placement', text: 'Keep away from direct sun and radiators; fabric can fade and wood can crack.' },
+          ],
+        },
+        dimensions: 'Confirmed at order',
+        materials: 'Solid wood bobbin-turned frame, cream-navy geometric fabric, navy ikat lumbar pillow',
+        specifications: [
+          'Bobbin-turned wooden armchair',
+          'Navy geometric fabric + ikat pillow',
+          'Single or living-room set option',
+          'Handmade in the workshop',
+        ],
+        sku: 'JIZAYN-BERJER-001',
+        gtin: undefined,
+        availability: 'InStock',
+        priceRange: {
+          min: 0,
+          max: 0,
+          currency: 'USD'
+        },
+        shopierUrl: 'https://www.shopier.com/jizayn',
+        amazonUrl: undefined,
+        amazonOffer: undefined,
+        etsyUrl: undefined,
+        etsyOffer: undefined,
+        metaTitle: 'Handmade Navy Pattern Bobbin Wooden Armchair | Jizayn',
+        metaDescription: 'Handmade bobbin wooden armchair. Navy geometric fabric, ikat pillow. Single or living-room set. Ask for price.',
+        metaKeywords: ['wooden armchair', 'handmade bergere', 'bobbin chair', 'navy armchair', 'living room set', 'Jizayn'],
+        faq: [
+          {
+            question: 'Is it a single chair or a set?',
+            answer: 'You can order a single armchair. A matching sofa and armchair living-room set, as in the salon photos, can also be made to order.'
+          },
+          {
+            question: 'What wood is it made from?',
+            answer: 'A solid wood bobbin-turned frame. Species and tone are chosen at order.'
+          },
+          {
+            question: 'What is the fabric?',
+            answer: 'Cream fabric with a small navy geometric pattern; the lumbar pillow is navy-and-white ikat. Fabric can be changed at order.'
+          },
+          {
+            question: 'What are the dimensions?',
+            answer: 'Final size is confirmed at order to suit your space.'
+          },
+          {
+            question: 'What is the price?',
+            answer: 'Ask us for the current price. It depends on a single armchair or a full set, plus wood and fabric.'
           }
         ],
         reviews: []

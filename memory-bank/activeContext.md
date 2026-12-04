@@ -1,6 +1,10 @@
 # Active Context — Jizayn
 
-Son güncelleme: 2026-11-24
+Son güncelleme: 2026-12-04
+
+## Oturum 2026-12-04
+- **Lacivert torna berjer eklendi** (id: navy-bobbin-bergere, sortOrder 7): görseller `public/images/products/Berjer/jizayn-berjer-*.webp` (kaynak: `public/uploads/products/LacivertBerjer/`). TR slug `el-yapimi-lacivert-desenli-torna-ahsap-berjer`, EN `handmade-navy-pattern-bobbin-wooden-armchair`. Ölçü/fiyat kullanıcıdan gelmedi → ölçü siparişte, `priceRange` 0 (SHOW_PRICES zaten false). Tekli berjer + eşleşen salon takımı seçeneği metinde.
+- **Öne çıkanlar:** `kumiko-lamp` `isFeatured: false`; yeni berjer `isFeatured: true`. Öne çıkanlar: oak-coffee-table, solid-wood-library, floral-walnut-sofa, navy-bobbin-bergere.
 
 ## Oturum 2026-12-02
 - **Kanepe eklendi** (id: floral-walnut-sofa, sortOrder 6): görseller `public/images/products/Kanepe/jizayn-kanepe-*.webp` (kaynak PNG: `public/uploads/products/Jizayn Çiçek işlemeli ceviz detaylı kanepe/`). 150.000 TL, ceviz/kayın (diğer ağaçlar siparişe göre), baskı kumaş, 2 hafta; ölçü ~165x70x90 cm **tahmini** (kullanıcı resme göre tahmin istedi). TR slug `el-yapimi-cicek-desenli-ceviz-detayli-kanepe`, EN `handmade-floral-print-walnut-detail-sofa`.
